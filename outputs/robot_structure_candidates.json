@@ -1,0 +1,738 @@
+{
+  "scene_path": "/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e.usda",
+  "right_root": "/World/UR5e_Right_Real",
+  "left_root": "/World/UR5e_Left_Real",
+  "right_ee_candidates": [
+    {
+      "path": "/World/UR5e_Right_Real/wrist_2_link/wrist_3_joint",
+      "type": "PhysicsRevoluteJoint",
+      "schemas": [
+        "PhysxJointAPI",
+        "PhysicsJointStateAPI:angular",
+        "PhysicsDriveAPI:angular"
+      ],
+      "world_bbox_info": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size": [
+          -6.805646932770577e+38,
+          -6.805646932770577e+38,
+          -6.805646932770577e+38
+        ],
+        "bbox_min": [
+          3.4028234663852886e+38,
+          3.4028234663852886e+38,
+          3.4028234663852886e+38
+        ],
+        "bbox_max": [
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38
+        ]
+      }
+    },
+    {
+      "path": "/World/UR5e_Right_Real/wrist_3_link",
+      "type": "Xform",
+      "schemas": [
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "world_bbox_info": {
+        "center": [
+          0.7399588366042639,
+          0.8172028738104873,
+          0.839568772342111
+        ],
+        "size": [
+          0.045788175424513966,
+          0.07510117409474237,
+          0.08157102831876151
+        ],
+        "bbox_min": [
+          0.7170647488920069,
+          0.7796522867631162,
+          0.7987832581827303
+        ],
+        "bbox_max": [
+          0.7628529243165209,
+          0.8547534608578585,
+          0.8803542865014918
+        ]
+      }
+    },
+    {
+      "path": "/World/UR5e_Right_Real/wrist_3_link/visuals",
+      "type": "Mesh",
+      "schemas": [],
+      "world_bbox_info": {
+        "center": [
+          0.7399588366042636,
+          0.8172028738104873,
+          0.839568772342111
+        ],
+        "size": [
+          0.045788175424513966,
+          0.07510117409474237,
+          0.08157102831876151
+        ],
+        "bbox_min": [
+          0.7170647488920067,
+          0.7796522867631162,
+          0.7987832581827302
+        ],
+        "bbox_max": [
+          0.7628529243165206,
+          0.8547534608578585,
+          0.8803542865014917
+        ]
+      }
+    },
+    {
+      "path": "/World/UR5e_Right_Real/wrist_3_link/collisions",
+      "type": "Mesh",
+      "schemas": [
+        "PhysicsCollisionAPI",
+        "PhysicsMeshCollisionAPI"
+      ],
+      "world_bbox_info": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size": [
+          -6.805646932770577e+38,
+          -6.805646932770577e+38,
+          -6.805646932770577e+38
+        ],
+        "bbox_min": [
+          3.4028234663852886e+38,
+          3.4028234663852886e+38,
+          3.4028234663852886e+38
+        ],
+        "bbox_max": [
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38
+        ]
+      }
+    },
+    {
+      "path": "/World/UR5e_Right_Real/wrist_3_link/wrist_3_flange",
+      "type": "PhysicsFixedJoint",
+      "schemas": [],
+      "world_bbox_info": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size": [
+          -6.805646932770577e+38,
+          -6.805646932770577e+38,
+          -6.805646932770577e+38
+        ],
+        "bbox_min": [
+          3.4028234663852886e+38,
+          3.4028234663852886e+38,
+          3.4028234663852886e+38
+        ],
+        "bbox_max": [
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38
+        ]
+      }
+    },
+    {
+      "path": "/World/UR5e_Right_Real/wrist_3_link/wrist_3_link_ft_frame",
+      "type": "PhysicsFixedJoint",
+      "schemas": [],
+      "world_bbox_info": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size": [
+          -6.805646932770577e+38,
+          -6.805646932770577e+38,
+          -6.805646932770577e+38
+        ],
+        "bbox_min": [
+          3.4028234663852886e+38,
+          3.4028234663852886e+38,
+          3.4028234663852886e+38
+        ],
+        "bbox_max": [
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38
+        ]
+      }
+    },
+    {
+      "path": "/World/UR5e_Right_Real/flange",
+      "type": "Xform",
+      "schemas": [
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "world_bbox_info": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size": [
+          -6.805646932770577e+38,
+          -6.805646932770577e+38,
+          -6.805646932770577e+38
+        ],
+        "bbox_min": [
+          3.4028234663852886e+38,
+          3.4028234663852886e+38,
+          3.4028234663852886e+38
+        ],
+        "bbox_max": [
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38
+        ]
+      }
+    },
+    {
+      "path": "/World/UR5e_Right_Real/flange/flange_tool0",
+      "type": "PhysicsFixedJoint",
+      "schemas": [],
+      "world_bbox_info": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size": [
+          -6.805646932770577e+38,
+          -6.805646932770577e+38,
+          -6.805646932770577e+38
+        ],
+        "bbox_min": [
+          3.4028234663852886e+38,
+          3.4028234663852886e+38,
+          3.4028234663852886e+38
+        ],
+        "bbox_max": [
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38
+        ]
+      }
+    },
+    {
+      "path": "/World/UR5e_Right_Real/tool0",
+      "type": "Xform",
+      "schemas": [
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "world_bbox_info": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size": [
+          -6.805646932770577e+38,
+          -6.805646932770577e+38,
+          -6.805646932770577e+38
+        ],
+        "bbox_min": [
+          3.4028234663852886e+38,
+          3.4028234663852886e+38,
+          3.4028234663852886e+38
+        ],
+        "bbox_max": [
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38
+        ]
+      }
+    }
+  ],
+  "left_ee_candidates": [
+    {
+      "path": "/World/UR5e_Left_Real/wrist_2_link/wrist_3_joint",
+      "type": "PhysicsRevoluteJoint",
+      "schemas": [
+        "PhysxJointAPI",
+        "PhysicsJointStateAPI:angular",
+        "PhysicsDriveAPI:angular"
+      ],
+      "world_bbox_info": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size": [
+          -6.805646932770577e+38,
+          -6.805646932770577e+38,
+          -6.805646932770577e+38
+        ],
+        "bbox_min": [
+          3.4028234663852886e+38,
+          3.4028234663852886e+38,
+          3.4028234663852886e+38
+        ],
+        "bbox_max": [
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38
+        ]
+      }
+    },
+    {
+      "path": "/World/UR5e_Left_Real/wrist_3_link",
+      "type": "Xform",
+      "schemas": [
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "world_bbox_info": {
+        "center": [
+          -0.7399588366042633,
+          -0.8172028738104873,
+          0.839568772342111
+        ],
+        "size": [
+          0.045788175424513966,
+          0.07510117409474226,
+          0.08157102831876151
+        ],
+        "bbox_min": [
+          -0.7628529243165203,
+          -0.8547534608578584,
+          0.7987832581827303
+        ],
+        "bbox_max": [
+          -0.7170647488920063,
+          -0.7796522867631162,
+          0.8803542865014918
+        ]
+      }
+    },
+    {
+      "path": "/World/UR5e_Left_Real/wrist_3_link/visuals",
+      "type": "Mesh",
+      "schemas": [],
+      "world_bbox_info": {
+        "center": [
+          -0.7399588366042632,
+          -0.8172028738104873,
+          0.839568772342111
+        ],
+        "size": [
+          0.045788175424513966,
+          0.07510117409474226,
+          0.08157102831876151
+        ],
+        "bbox_min": [
+          -0.7628529243165202,
+          -0.8547534608578584,
+          0.7987832581827302
+        ],
+        "bbox_max": [
+          -0.7170647488920062,
+          -0.7796522867631162,
+          0.8803542865014917
+        ]
+      }
+    },
+    {
+      "path": "/World/UR5e_Left_Real/wrist_3_link/collisions",
+      "type": "Mesh",
+      "schemas": [
+        "PhysicsCollisionAPI",
+        "PhysicsMeshCollisionAPI"
+      ],
+      "world_bbox_info": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size": [
+          -6.805646932770577e+38,
+          -6.805646932770577e+38,
+          -6.805646932770577e+38
+        ],
+        "bbox_min": [
+          3.4028234663852886e+38,
+          3.4028234663852886e+38,
+          3.4028234663852886e+38
+        ],
+        "bbox_max": [
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38
+        ]
+      }
+    },
+    {
+      "path": "/World/UR5e_Left_Real/wrist_3_link/wrist_3_flange",
+      "type": "PhysicsFixedJoint",
+      "schemas": [],
+      "world_bbox_info": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size": [
+          -6.805646932770577e+38,
+          -6.805646932770577e+38,
+          -6.805646932770577e+38
+        ],
+        "bbox_min": [
+          3.4028234663852886e+38,
+          3.4028234663852886e+38,
+          3.4028234663852886e+38
+        ],
+        "bbox_max": [
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38
+        ]
+      }
+    },
+    {
+      "path": "/World/UR5e_Left_Real/wrist_3_link/wrist_3_link_ft_frame",
+      "type": "PhysicsFixedJoint",
+      "schemas": [],
+      "world_bbox_info": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size": [
+          -6.805646932770577e+38,
+          -6.805646932770577e+38,
+          -6.805646932770577e+38
+        ],
+        "bbox_min": [
+          3.4028234663852886e+38,
+          3.4028234663852886e+38,
+          3.4028234663852886e+38
+        ],
+        "bbox_max": [
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38
+        ]
+      }
+    },
+    {
+      "path": "/World/UR5e_Left_Real/flange",
+      "type": "Xform",
+      "schemas": [
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "world_bbox_info": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size": [
+          -6.805646932770577e+38,
+          -6.805646932770577e+38,
+          -6.805646932770577e+38
+        ],
+        "bbox_min": [
+          3.4028234663852886e+38,
+          3.4028234663852886e+38,
+          3.4028234663852886e+38
+        ],
+        "bbox_max": [
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38
+        ]
+      }
+    },
+    {
+      "path": "/World/UR5e_Left_Real/flange/flange_tool0",
+      "type": "PhysicsFixedJoint",
+      "schemas": [],
+      "world_bbox_info": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size": [
+          -6.805646932770577e+38,
+          -6.805646932770577e+38,
+          -6.805646932770577e+38
+        ],
+        "bbox_min": [
+          3.4028234663852886e+38,
+          3.4028234663852886e+38,
+          3.4028234663852886e+38
+        ],
+        "bbox_max": [
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38
+        ]
+      }
+    },
+    {
+      "path": "/World/UR5e_Left_Real/tool0",
+      "type": "Xform",
+      "schemas": [
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "world_bbox_info": {
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "size": [
+          -6.805646932770577e+38,
+          -6.805646932770577e+38,
+          -6.805646932770577e+38
+        ],
+        "bbox_min": [
+          3.4028234663852886e+38,
+          3.4028234663852886e+38,
+          3.4028234663852886e+38
+        ],
+        "bbox_max": [
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38,
+          -3.4028234663852886e+38
+        ]
+      }
+    }
+  ],
+  "joint_candidates": [
+    {
+      "path": "/World/UR5e_Left_Real/Looks/material_JointGrey",
+      "type": "Material",
+      "schemas": []
+    },
+    {
+      "path": "/World/UR5e_Left_Real/Looks/material_JointGrey/Shader",
+      "type": "Shader",
+      "schemas": [
+        "NodeDefAPI"
+      ]
+    },
+    {
+      "path": "/World/UR5e_Left_Real/world/base_joint",
+      "type": "PhysicsFixedJoint",
+      "schemas": []
+    },
+    {
+      "path": "/World/UR5e_Left_Real/root_joint",
+      "type": "PhysicsFixedJoint",
+      "schemas": [
+        "PhysicsArticulationRootAPI",
+        "PhysxArticulationAPI"
+      ]
+    },
+    {
+      "path": "/World/UR5e_Left_Real/base_link/base_link_base_fixed_joint",
+      "type": "PhysicsFixedJoint",
+      "schemas": []
+    },
+    {
+      "path": "/World/UR5e_Left_Real/base_link/base_link_base_link_inertia",
+      "type": "PhysicsFixedJoint",
+      "schemas": []
+    },
+    {
+      "path": "/World/UR5e_Left_Real/base_link_inertia/shoulder_pan_joint",
+      "type": "PhysicsRevoluteJoint",
+      "schemas": [
+        "PhysxJointAPI",
+        "PhysicsJointStateAPI:angular",
+        "PhysicsDriveAPI:angular"
+      ]
+    },
+    {
+      "path": "/World/UR5e_Left_Real/shoulder_link/shoulder_lift_joint",
+      "type": "PhysicsRevoluteJoint",
+      "schemas": [
+        "PhysxJointAPI",
+        "PhysicsJointStateAPI:angular",
+        "PhysicsDriveAPI:angular"
+      ]
+    },
+    {
+      "path": "/World/UR5e_Left_Real/upper_arm_link/elbow_joint",
+      "type": "PhysicsRevoluteJoint",
+      "schemas": [
+        "PhysxJointAPI",
+        "PhysicsJointStateAPI:angular",
+        "PhysicsDriveAPI:angular"
+      ]
+    },
+    {
+      "path": "/World/UR5e_Left_Real/forearm_link/wrist_1_joint",
+      "type": "PhysicsRevoluteJoint",
+      "schemas": [
+        "PhysxJointAPI",
+        "PhysicsJointStateAPI:angular",
+        "PhysicsDriveAPI:angular"
+      ]
+    },
+    {
+      "path": "/World/UR5e_Left_Real/wrist_1_link/wrist_2_joint",
+      "type": "PhysicsRevoluteJoint",
+      "schemas": [
+        "PhysxJointAPI",
+        "PhysicsJointStateAPI:angular",
+        "PhysicsDriveAPI:angular"
+      ]
+    },
+    {
+      "path": "/World/UR5e_Left_Real/wrist_2_link/wrist_3_joint",
+      "type": "PhysicsRevoluteJoint",
+      "schemas": [
+        "PhysxJointAPI",
+        "PhysicsJointStateAPI:angular",
+        "PhysicsDriveAPI:angular"
+      ]
+    },
+    {
+      "path": "/World/UR5e_Left_Real/wrist_3_link/wrist_3_flange",
+      "type": "PhysicsFixedJoint",
+      "schemas": []
+    },
+    {
+      "path": "/World/UR5e_Left_Real/wrist_3_link/wrist_3_link_ft_frame",
+      "type": "PhysicsFixedJoint",
+      "schemas": []
+    },
+    {
+      "path": "/World/UR5e_Left_Real/flange/flange_tool0",
+      "type": "PhysicsFixedJoint",
+      "schemas": []
+    },
+    {
+      "path": "/World/UR5e_Right_Real/Looks/material_JointGrey",
+      "type": "Material",
+      "schemas": []
+    },
+    {
+      "path": "/World/UR5e_Right_Real/Looks/material_JointGrey/Shader",
+      "type": "Shader",
+      "schemas": [
+        "NodeDefAPI"
+      ]
+    },
+    {
+      "path": "/World/UR5e_Right_Real/world/base_joint",
+      "type": "PhysicsFixedJoint",
+      "schemas": []
+    },
+    {
+      "path": "/World/UR5e_Right_Real/root_joint",
+      "type": "PhysicsFixedJoint",
+      "schemas": [
+        "PhysicsArticulationRootAPI",
+        "PhysxArticulationAPI"
+      ]
+    },
+    {
+      "path": "/World/UR5e_Right_Real/base_link/base_link_base_fixed_joint",
+      "type": "PhysicsFixedJoint",
+      "schemas": []
+    },
+    {
+      "path": "/World/UR5e_Right_Real/base_link/base_link_base_link_inertia",
+      "type": "PhysicsFixedJoint",
+      "schemas": []
+    },
+    {
+      "path": "/World/UR5e_Right_Real/base_link_inertia/shoulder_pan_joint",
+      "type": "PhysicsRevoluteJoint",
+      "schemas": [
+        "PhysxJointAPI",
+        "PhysicsJointStateAPI:angular",
+        "PhysicsDriveAPI:angular"
+      ]
+    },
+    {
+      "path": "/World/UR5e_Right_Real/shoulder_link/shoulder_lift_joint",
+      "type": "PhysicsRevoluteJoint",
+      "schemas": [
+        "PhysxJointAPI",
+        "PhysicsJointStateAPI:angular",
+        "PhysicsDriveAPI:angular"
+      ]
+    },
+    {
+      "path": "/World/UR5e_Right_Real/upper_arm_link/elbow_joint",
+      "type": "PhysicsRevoluteJoint",
+      "schemas": [
+        "PhysxJointAPI",
+        "PhysicsJointStateAPI:angular",
+        "PhysicsDriveAPI:angular"
+      ]
+    },
+    {
+      "path": "/World/UR5e_Right_Real/forearm_link/wrist_1_joint",
+      "type": "PhysicsRevoluteJoint",
+      "schemas": [
+        "PhysxJointAPI",
+        "PhysicsJointStateAPI:angular",
+        "PhysicsDriveAPI:angular"
+      ]
+    },
+    {
+      "path": "/World/UR5e_Right_Real/wrist_1_link/wrist_2_joint",
+      "type": "PhysicsRevoluteJoint",
+      "schemas": [
+        "PhysxJointAPI",
+        "PhysicsJointStateAPI:angular",
+        "PhysicsDriveAPI:angular"
+      ]
+    },
+    {
+      "path": "/World/UR5e_Right_Real/wrist_2_link/wrist_3_joint",
+      "type": "PhysicsRevoluteJoint",
+      "schemas": [
+        "PhysxJointAPI",
+        "PhysicsJointStateAPI:angular",
+        "PhysicsDriveAPI:angular"
+      ]
+    },
+    {
+      "path": "/World/UR5e_Right_Real/wrist_3_link/wrist_3_flange",
+      "type": "PhysicsFixedJoint",
+      "schemas": []
+    },
+    {
+      "path": "/World/UR5e_Right_Real/wrist_3_link/wrist_3_link_ft_frame",
+      "type": "PhysicsFixedJoint",
+      "schemas": []
+    },
+    {
+      "path": "/World/UR5e_Right_Real/flange/flange_tool0",
+      "type": "PhysicsFixedJoint",
+      "schemas": []
+    }
+  ],
+  "keyword_matches_count": 160
+}

@@ -1,0 +1,39 @@
+{
+  "version": "numerical_ik_v1_selected",
+  "status": "success_numerical_ik_v1",
+  "right_arm": {
+    "approach_pose": [
+      1.25,
+      -1.090000033378601,
+      1.3899999856948853,
+      -1.25,
+      0.550000011920929,
+      0.20000000298023224
+    ],
+    "best_tool0": [
+      0.23339776694774628,
+      0.00816553458571434,
+      1.1877655982971191
+    ],
+    "final_tool0": [
+      0.23339776694774628,
+      0.008165545761585236,
+      1.1877655982971191
+    ]
+  },
+  "target": {
+    "approach": [
+      0.2199999988079071,
+      0.0,
+      1.1690000295639038
+    ],
+    "treat": [
+      0.2199999988079071,
+      0.0,
+      1.0490000247955322
+    ],
+    "best_distance_to_approach": 0.02446063607931137,
+    "best_distance_to_treat": 0.13964977860450745
+  },
+  "note": "This pose reaches approach point. Next step should be treatment descent V1."
+}

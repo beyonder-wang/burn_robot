@@ -1,0 +1,24 @@
+{
+  "preset_version": "v1.0",
+  "description": "Best preset before Numerical IK V1. Right arm is close to severe wound approach/treat target.",
+  "right_arm": {
+    "treatment_ready_pose": [
+      1.25,
+      -0.85,
+      1.15,
+      -1.25,
+      0.55,
+      0.2
+    ]
+  },
+  "left_arm": {
+    "observe_ready_pose": [
+      -0.35,
+      -0.85,
+      1.15,
+      -1.25,
+      -0.55,
+      -0.2
+    ]
+  }
+}

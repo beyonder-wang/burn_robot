@@ -1,0 +1,140 @@
+{
+  "scene_path": "/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e.usda",
+  "detection_json": "/nvme-ssd/wangboyu/burn_robot_mvp/outputs/detection_result.json",
+  "mapper": "CoordinateMapperV1_usd_prim_ground_truth",
+  "num_targets": 3,
+  "targets": [
+    {
+      "class": "severe",
+      "source_detection": {
+        "bbox_pixel": [
+          817,
+          66,
+          1074,
+          285
+        ],
+        "center_pixel": [
+          945,
+          175
+        ],
+        "area_pixel": 28121,
+        "confidence": 1.0
+      },
+      "usd_prim_path": "/World/Wound_Severe",
+      "world_center": [
+        0.21999999999999997,
+        0.0,
+        0.989
+      ],
+      "approach_position": [
+        0.21999999999999997,
+        0.0,
+        1.169
+      ],
+      "approach_height": 0.18,
+      "world_bbox_min": [
+        0.1600000013411045,
+        -0.032499998807907104,
+        0.9840000001117587
+      ],
+      "world_bbox_max": [
+        0.27999999865889547,
+        0.032499998807907104,
+        0.9939999998882413
+      ],
+      "world_size": [
+        0.11999999731779096,
+        0.06499999761581421,
+        0.009999999776482582
+      ]
+    },
+    {
+      "class": "moderate",
+      "source_detection": {
+        "bbox_pixel": [
+          462,
+          278,
+          718,
+          498
+        ],
+        "center_pixel": [
+          590,
+          387
+        ],
+        "area_pixel": 28404,
+        "confidence": 1.0
+      },
+      "usd_prim_path": "/World/Wound_Moderate",
+      "world_center": [
+        0.0,
+        0.0,
+        0.989
+      ],
+      "approach_position": [
+        0.0,
+        0.0,
+        1.169
+      ],
+      "approach_height": 0.18,
+      "world_bbox_min": [
+        -0.05999999865889549,
+        -0.032499998807907104,
+        0.9840000001117587
+      ],
+      "world_bbox_max": [
+        0.05999999865889549,
+        0.032499998807907104,
+        0.9939999998882413
+      ],
+      "world_size": [
+        0.11999999731779099,
+        0.06499999761581421,
+        0.009999999776482582
+      ]
+    },
+    {
+      "class": "mild",
+      "source_detection": {
+        "bbox_pixel": [
+          104,
+          492,
+          361,
+          714
+        ],
+        "center_pixel": [
+          232,
+          602
+        ],
+        "area_pixel": 28385,
+        "confidence": 1.0
+      },
+      "usd_prim_path": "/World/Wound_Mild",
+      "world_center": [
+        -0.21999999999999997,
+        0.0,
+        0.989
+      ],
+      "approach_position": [
+        -0.21999999999999997,
+        0.0,
+        1.169
+      ],
+      "approach_height": 0.18,
+      "world_bbox_min": [
+        -0.27999999865889547,
+        -0.032499998807907104,
+        0.9840000001117587
+      ],
+      "world_bbox_max": [
+        -0.1600000013411045,
+        0.032499998807907104,
+        0.9939999998882413
+      ],
+      "world_size": [
+        0.11999999731779096,
+        0.06499999761581421,
+        0.009999999776482582
+      ]
+    }
+  ]
+}

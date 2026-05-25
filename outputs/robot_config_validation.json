@@ -1,0 +1,180 @@
+{
+  "scene_path": "/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e.usda",
+  "config_path": "/nvme-ssd/wangboyu/burn_robot_mvp/configs/robot_config.json",
+  "arms": {
+    "right_arm": {
+      "root_path": "/World/UR5e_Right_Real",
+      "end_effector_path": "/World/UR5e_Right_Real/tool0",
+      "root_valid": true,
+      "end_effector_valid": true,
+      "flange_valid": true,
+      "wrist_3_link_valid": true,
+      "joint_validity": {
+        "shoulder_pan_joint": {
+          "path": "/World/UR5e_Right_Real/base_link_inertia/shoulder_pan_joint",
+          "valid": true
+        },
+        "shoulder_lift_joint": {
+          "path": "/World/UR5e_Right_Real/shoulder_link/shoulder_lift_joint",
+          "valid": true
+        },
+        "elbow_joint": {
+          "path": "/World/UR5e_Right_Real/upper_arm_link/elbow_joint",
+          "valid": true
+        },
+        "wrist_1_joint": {
+          "path": "/World/UR5e_Right_Real/forearm_link/wrist_1_joint",
+          "valid": true
+        },
+        "wrist_2_joint": {
+          "path": "/World/UR5e_Right_Real/wrist_1_link/wrist_2_joint",
+          "valid": true
+        },
+        "wrist_3_joint": {
+          "path": "/World/UR5e_Right_Real/wrist_2_link/wrist_3_joint",
+          "valid": true
+        }
+      },
+      "world_positions": {
+        "root_path": {
+          "path": "/World/UR5e_Right_Real",
+          "valid": true,
+          "world_position": [
+            0.95,
+            0.0,
+            0.78
+          ]
+        },
+        "end_effector_path": {
+          "path": "/World/UR5e_Right_Real/tool0",
+          "valid": true,
+          "world_position": [
+            0.7170999616384508,
+            0.8172000050544739,
+            0.8428000050783158
+          ]
+        },
+        "flange_path": {
+          "path": "/World/UR5e_Right_Real/flange",
+          "valid": true,
+          "world_position": [
+            0.7170999616384508,
+            0.8172000050544739,
+            0.8428000050783158
+          ]
+        },
+        "wrist_3_link_path": {
+          "path": "/World/UR5e_Right_Real/wrist_3_link",
+          "valid": true,
+          "world_position": [
+            0.7170999616384508,
+            0.8172000050544739,
+            0.8428000050783158
+          ]
+        }
+      }
+    },
+    "left_arm": {
+      "root_path": "/World/UR5e_Left_Real",
+      "end_effector_path": "/World/UR5e_Left_Real/tool0",
+      "root_valid": true,
+      "end_effector_valid": true,
+      "flange_valid": true,
+      "wrist_3_link_valid": true,
+      "joint_validity": {
+        "shoulder_pan_joint": {
+          "path": "/World/UR5e_Left_Real/base_link_inertia/shoulder_pan_joint",
+          "valid": true
+        },
+        "shoulder_lift_joint": {
+          "path": "/World/UR5e_Left_Real/shoulder_link/shoulder_lift_joint",
+          "valid": true
+        },
+        "elbow_joint": {
+          "path": "/World/UR5e_Left_Real/upper_arm_link/elbow_joint",
+          "valid": true
+        },
+        "wrist_1_joint": {
+          "path": "/World/UR5e_Left_Real/forearm_link/wrist_1_joint",
+          "valid": true
+        },
+        "wrist_2_joint": {
+          "path": "/World/UR5e_Left_Real/wrist_1_link/wrist_2_joint",
+          "valid": true
+        },
+        "wrist_3_joint": {
+          "path": "/World/UR5e_Left_Real/wrist_2_link/wrist_3_joint",
+          "valid": true
+        }
+      },
+      "world_positions": {
+        "root_path": {
+          "path": "/World/UR5e_Left_Real",
+          "valid": true,
+          "world_position": [
+            -0.95,
+            0.0,
+            0.78
+          ]
+        },
+        "end_effector_path": {
+          "path": "/World/UR5e_Left_Real/tool0",
+          "valid": true,
+          "world_position": [
+            -0.7170999616384504,
+            -0.8172000050544739,
+            0.8428000050783158
+          ]
+        },
+        "flange_path": {
+          "path": "/World/UR5e_Left_Real/flange",
+          "valid": true,
+          "world_position": [
+            -0.7170999616384504,
+            -0.8172000050544739,
+            0.8428000050783158
+          ]
+        },
+        "wrist_3_link_path": {
+          "path": "/World/UR5e_Left_Real/wrist_3_link",
+          "valid": true,
+          "world_position": [
+            -0.7170999616384504,
+            -0.8172000050544739,
+            0.8428000050783158
+          ]
+        }
+      }
+    }
+  },
+  "task_plan_check": {
+    "selected_target_class": "severe",
+    "selected_target_world_center": [
+      0.21999999999999997,
+      0.0,
+      0.989
+    ],
+    "right_approach_position": [
+      0.21999999999999997,
+      0.0,
+      1.169
+    ],
+    "right_treat_position": [
+      0.21999999999999997,
+      0.0,
+      1.049
+    ],
+    "right_ee_to_approach_distance": 1.0106090524079467,
+    "right_ee_to_treat_distance": 0.9784899887212357,
+    "left_ee_world_position": [
+      -0.7170999616384504,
+      -0.8172000050544739,
+      0.8428000050783158
+    ],
+    "right_ee_world_position": [
+      0.7170999616384508,
+      0.8172000050544739,
+      0.8428000050783158
+    ]
+  }
+}

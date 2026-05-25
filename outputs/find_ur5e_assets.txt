@@ -1,0 +1,10 @@
+/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e_before_medbed.usda
+/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e_before_medbed_v2.usda
+/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e_ee_v0.usda
+/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e_final_scene.usda
+/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e_medbed_v1.usda
+/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e_medbed_v2_good.usda
+/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e.usda
+/nvme-ssd/wangboyu/burn_robot_mvp/outputs/checkpoints/burn_robot_scene_with_ur5e_before_ee_v0.usda
+/nvme-ssd/wangboyu/isaac_docker/workspace/ur5e_isaac/ur5e_isaac.usd
+/nvme-ssd/wangboyu/isaac_docker/workspace/ur5e-test-scene.usd

@@ -1,0 +1,101 @@
+{
+  "status": "success_treatment_tip_ik_v2",
+  "input_scene": "/workspace/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e_ee_v0.usda",
+  "output_scene": "/workspace/burn_robot_mvp/outputs/burn_robot_scene_treatment_tip_ik_v2.usda",
+  "right_root": "/World/UR5e_Right_Real",
+  "treatment_tip_path": "/World/UR5e_Right_Real/tool0/TreatmentTip",
+  "control_method": "direct_usd_physx_drive_target_position",
+  "target": {
+    "class": "severe",
+    "treat": [
+      0.21999999999999997,
+      0.0,
+      1.049
+    ],
+    "approach": [
+      0.21999999999999997,
+      0.0,
+      1.129
+    ],
+    "approach_lift_z": 0.08
+  },
+  "dof_names": [
+    "shoulder_pan_joint",
+    "shoulder_lift_joint",
+    "elbow_joint",
+    "wrist_1_joint",
+    "wrist_2_joint",
+    "wrist_3_joint"
+  ],
+  "joint_paths": {
+    "shoulder_pan_joint": "/World/UR5e_Right_Real/base_link_inertia/shoulder_pan_joint",
+    "shoulder_lift_joint": "/World/UR5e_Right_Real/shoulder_link/shoulder_lift_joint",
+    "elbow_joint": "/World/UR5e_Right_Real/upper_arm_link/elbow_joint",
+    "wrist_1_joint": "/World/UR5e_Right_Real/forearm_link/wrist_1_joint",
+    "wrist_2_joint": "/World/UR5e_Right_Real/wrist_1_link/wrist_2_joint",
+    "wrist_3_joint": "/World/UR5e_Right_Real/wrist_2_link/wrist_3_joint"
+  },
+  "start_pose": [
+    1.14,
+    -0.7925,
+    1.495,
+    -2.055,
+    0.41000000000000003,
+    0.07
+  ],
+  "approach_pose": [
+    1.1199999999999999,
+    -0.8324999999999999,
+    1.5600000000000003,
+    -2.4700000000000006,
+    0.5700000000000001,
+    0.07
+  ],
+  "treat_pose": [
+    1.1199999999999999,
+    -0.7525,
+    1.6400000000000003,
+    -2.4700000000000006,
+    0.5700000000000001,
+    0.07
+  ],
+  "retreat_pose": [
+    1.1199999999999999,
+    -0.8324999999999999,
+    1.5600000000000003,
+    -2.4700000000000006,
+    0.5700000000000001,
+    0.07
+  ],
+  "start_treatment_tip": [
+    0.16140665591506412,
+    -0.005881258152616642,
+    1.0547059018152685
+  ],
+  "approach_treatment_tip": [
+    0.21983174296804658,
+    -2.297586692212583e-05,
+    1.1291566554017378
+  ],
+  "final_treatment_tip": [
+    0.22061525937083154,
+    -0.0004023120554607629,
+    1.0478628263909247
+  ],
+  "start_distance_to_approach": 0.09480180480136408,
+  "start_distance_to_treat": 0.05916355706039734,
+  "approach_distance_to_approach": 0.00023103946449951664,
+  "approach_distance_to_treat": 0.08015683528877758,
+  "final_distance_to_approach": 0.08114050369792265,
+  "final_distance_to_treat": 0.0013540911714291694,
+  "approach_candidates": 265,
+  "treat_candidates": 169,
+  "num_candidates": 434,
+  "notes": [
+    "V2 controls USD PhysX angular drive targetPosition directly.",
+    "Internal joint unit is radian.",
+    "USD angular drive targetPosition is written in degree.",
+    "Retreat pose currently reuses approach pose.",
+    "Next step can use this JSON to generate trajectory animation."
+  ]
+}

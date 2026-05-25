@@ -1,0 +1,82 @@
+{
+  "image": "/nvme-ssd/wangboyu/burn_robot_mvp/outputs/scene_check/detection/rgb_0009.png",
+  "detector": "BurnDetectorV1_color_threshold_connected_components",
+  "num_detections": 3,
+  "detections": [
+    {
+      "class": "mild",
+      "bbox_pixel": [
+        104,
+        492,
+        361,
+        714
+      ],
+      "center_pixel": [
+        232,
+        602
+      ],
+      "area_pixel": 28385,
+      "confidence": 1.0,
+      "debug": {
+        "mean_rgb": [
+          228.09,
+          203.53,
+          190.39
+        ],
+        "brightness": 207.34,
+        "red_gap_g": 24.57,
+        "red_gap_b": 37.71
+      }
+    },
+    {
+      "class": "moderate",
+      "bbox_pixel": [
+        462,
+        278,
+        718,
+        498
+      ],
+      "center_pixel": [
+        590,
+        387
+      ],
+      "area_pixel": 28404,
+      "confidence": 1.0,
+      "debug": {
+        "mean_rgb": [
+          205.32,
+          119.17,
+          106.94
+        ],
+        "brightness": 143.81,
+        "red_gap_g": 86.15,
+        "red_gap_b": 98.38
+      }
+    },
+    {
+      "class": "severe",
+      "bbox_pixel": [
+        817,
+        66,
+        1074,
+        285
+      ],
+      "center_pixel": [
+        945,
+        175
+      ],
+      "area_pixel": 28121,
+      "confidence": 1.0,
+      "debug": {
+        "mean_rgb": [
+          181.06,
+          124.32,
+          105.14
+        ],
+        "brightness": 136.84,
+        "red_gap_g": 56.74,
+        "red_gap_b": 75.92
+      }
+    }
+  ]
+}

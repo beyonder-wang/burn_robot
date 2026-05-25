@@ -1,0 +1,717 @@
+[Info] [carb] Logging to file: /isaac-sim/kit/logs/Kit/Isaac-Sim/4.0/kit_20260521_182657.log
+2026-05-21 18:26:57 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available.
+[0.138s] [ext: omni.kit.async_engine-0.0.0] startup
+[1.076s] [ext: omni.stats-0.0.0] startup
+[1.143s] [ext: omni.client-1.1.0] startup
+[1.272s] [ext: omni.datastore-0.0.0] startup
+[1.273s] [ext: omni.blobkey-1.1.0] startup
+[1.273s] [ext: omni.ujitso.default-1.0.0] startup
+[1.274s] [ext: omni.hsscclient-0.0.0] startup
+[1.326s] [ext: omni.rtx.shadercache.vulkan-1.0.0] startup
+[1.411s] [ext: omni.assets.plugins-0.0.0] startup
+[1.414s] [ext: omni.gpu_foundation-0.0.0] startup
+[1.512s] [ext: carb.windowing.plugins-1.0.0] startup
+2026-05-21 18:26:58 [1,441ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 18:26:58 [1,441ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+[1.516s] [ext: omni.kit.renderer.init-0.0.0] startup
+2026-05-21 18:26:58 [1,498ms] [Warning] [omni.platforminfo.plugin] failed to open the default display.  Can't verify X Server version.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 550.144.03    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA RTX A6000                 | Yes: 0 |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2230      | 1435de0e.. |
+|     |                                  |        |     |            | 1a        |            |
+|=============================================================================================|
+| OS: 22.04.3 LTS (Jammy Jellyfish) ubuntu, Version: 22.04.3, Kernel: 6.8.0-106-generic
+| Processor: Intel(R) Xeon(R) Gold 6240 CPU @ 2.60GHz | Cores: 36 | Logical: 72
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 515614 | Free Memory: 354960
+| Total Page/Swap (MB): 1951 | Free Page/Swap: 0
+|---------------------------------------------------------------------------------------------|
+2026-05-21 18:26:59 [2,320ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+[2.811s] [ext: omni.kit.pipapi-0.0.0] startup
+[2.892s] [ext: omni.kit.pip_archive-0.0.0] startup
+[2.956s] [ext: omni.pip.compute-1.3.1] startup
+[3.132s] [ext: omni.pip.cloud-1.1.3] startup
+[3.299s] [ext: omni.isaac.core_archive-2.3.0] startup
+[3.368s] [ext: omni.isaac.ml_archive-2.0.1] startup
+[3.436s] [ext: omni.mtlx-0.1.0] startup
+[3.489s] [ext: omni.usd.config-1.0.3] startup
+[3.547s] [ext: omni.gpucompute.plugins-0.0.0] startup
+[3.548s] [ext: omni.usd.libs-1.0.0] startup
+[3.692s] [ext: omni.kit.telemetry-0.5.0] startup
+[3.910s] [ext: omni.kit.loop-isaac-1.2.0] startup
+[3.982s] [ext: omni.kit.test-0.0.0] startup
+[4.737s] [ext: omni.appwindow-1.1.8] startup
+2026-05-21 18:27:01 [4,664ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 18:27:01 [4,664ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+[4.789s] [ext: omni.kit.renderer.core-1.0.1] startup
+2026-05-21 18:27:02 [4,718ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 18:27:02 [4,718ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 18:27:02 [4,736ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 18:27:02 [4,736ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+[4.898s] [ext: omni.kit.renderer.capture-0.0.0] startup
+[5.017s] [ext: omni.kit.renderer.imgui-1.0.1] startup
+2026-05-21 18:27:02 [4,946ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 18:27:02 [4,946ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 18:27:02 [4,950ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 18:27:02 [4,950ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 18:27:02 [4,951ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 18:27:02 [4,951ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+[5.303s] [ext: omni.ui-2.23.11] startup
+[5.385s] [ext: omni.kit.mainwindow-1.0.3] startup
+[5.473s] [ext: carb.audio-0.1.0] startup
+[5.479s] [ext: omni.uiaudio-1.0.0] startup
+[5.545s] [ext: omni.kit.uiapp-0.0.0] startup
+[5.545s] [ext: omni.usd.schema.forcefield-106.0.16] startup
+[6.254s] [ext: omni.usd.schema.scene.visualization-2.0.2] startup
+[6.370s] [ext: omni.usd.schema.audio-0.0.0] startup
+[6.480s] [ext: omni.usd.schema.semantics-0.0.0] startup
+[6.637s] [ext: omni.usd.schema.anim-0.0.0] startup
+[6.834s] [ext: omni.usd.schema.omnigraph-1.0.0] startup
+[6.977s] [ext: omni.usd.schema.physx-106.0.16] startup
+[7.199s] [ext: omni.anim.navigation.schema-106.0.2] startup
+[7.322s] [ext: omni.usd.schema.omniscripting-1.0.0] startup
+[7.448s] [ext: omni.anim.graph.schema-106.0.2] startup
+[7.575s] [ext: omni.usd.schema.geospatial-0.0.0] startup
+[7.685s] [ext: omni.usd.schema.isaac-2.0.2] startup
+[7.948s] [ext: omni.kit.window.popup_dialog-2.0.24] startup
+[8.054s] [ext: omni.graph.exec-0.9.3] startup
+[8.056s] [ext: omni.kit.widget.nucleus_connector-1.1.5] startup
+[8.160s] [ext: omni.kit.usd_undo-0.1.8] startup
+[8.229s] [ext: omni.kit.exec.core-0.13.0] startup
+[8.352s] [ext: omni.usd_resolver-1.0.0] startup
+[8.423s] [ext: omni.resourcemonitor-105.0.1] startup
+[8.512s] [ext: omni.kit.actions.core-1.0.0] startup
+[8.599s] [ext: omni.activity.core-1.0.1] startup
+[8.690s] [ext: omni.usd.core-1.2.11] startup
+[8.697s] [ext: omni.timeline-1.0.10] startup
+[8.752s] [ext: omni.kit.commands-1.4.9] startup
+[8.884s] [ext: usdrt.scenegraph-7.4.8] startup
+[9.372s] [ext: omni.kit.audiodeviceenum-1.0.1] startup
+[9.443s] [ext: omni.hydra.usdrt_delegate-7.4.7] startup
+[9.543s] [ext: omni.hydra.scene_delegate-0.3.3] startup
+[9.556s] [ext: omni.usd-1.10.39] startup
+[9.937s] [ext: omni.kit.widget.nucleus_info-1.0.2] startup
+[10.026s] [ext: omni.kit.notification_manager-1.0.8] startup
+[10.111s] [ext: omni.kit.clipboard-1.0.3] startup
+[10.189s] [ext: omni.kit.widget.path_field-2.0.9] startup
+[10.280s] [ext: omni.kit.helper.file_utils-0.1.7] startup
+[10.382s] [ext: omni.kit.search_core-1.0.5] startup
+[10.455s] [ext: omni.kit.widget.context_menu-1.2.1] startup
+[10.545s] [ext: omni.kit.widget.browser_bar-2.0.9] startup
+[10.636s] [ext: omni.kit.widget.filebrowser-2.3.47] startup
+[10.803s] [ext: omni.kit.collaboration.telemetry-1.0.0] startup
+[10.915s] [ext: omni.kit.widget.options_menu-1.1.4] startup
+[11.038s] [ext: omni.kit.widget.search_delegate-1.0.4] startup
+[11.142s] [ext: omni.ui.scene-1.9.3] startup
+[11.216s] [ext: omni.kit.widget.options_button-1.0.2] startup
+[11.307s] [ext: omni.iray.libs-0.0.0] startup
+[11.325s] [ext: omni.ujitso.processor.texture-1.0.0] startup
+[11.329s] [ext: omni.kit.window.filepicker-2.10.32] startup
+[11.602s] [ext: omni.kit.collaboration.channel_manager-1.0.11] startup
+[11.696s] [ext: omni.mdl.neuraylib-0.2.4] startup
+[11.768s] [ext: omni.ujitso.client-0.0.0] startup
+[11.769s] [ext: omni.mdl-52.0.1] startup
+[12.125s] [ext: omni.kit.window.file_importer-1.1.11] startup
+[12.221s] [ext: omni.kit.usd.layers-2.1.30] startup
+[12.390s] [ext: omni.volume-0.5.0] startup
+[12.445s] [ext: omni.kit.menu.utils-1.5.23] startup
+[12.729s] [ext: omni.kit.context_menu-1.8.0] startup
+[12.839s] [ext: omni.hydra.rtx-0.2.0] startup
+[12.876s] [ext: omni.kit.material.library-1.4.0] startup
+[13.026s] [ext: omni.hydra.engine.stats-1.0.1] startup
+[13.119s] [ext: omni.kit.widget.searchable_combobox-1.0.5] startup
+[13.217s] [ext: omni.kit.viewport.registry-104.0.6] startup
+[13.373s] [ext: omni.kit.raycast.query-1.0.5] startup
+[13.488s] [ext: omni.kit.primitive.mesh-1.0.16] startup
+[13.634s] [ext: omni.kit.widget.settings-1.1.0] startup
+[13.754s] [ext: omni.kit.widget.prompt-1.0.7] startup
+[13.845s] [ext: omni.kit.collaboration.presence_layer-1.0.8] startup
+[13.959s] [ext: omni.kit.hotkeys.core-1.3.3] startup
+[13.962s] [ext: omni.kit.window.preferences-1.5.1] startup
+[14.156s] [ext: omni.kit.widget.live_session_management.ui-1.0.1] startup
+[14.284s] [ext: omni.kit.window.drop_support-1.0.1] startup
+[14.367s] [ext: omni.kit.hydra_texture-1.2.6] startup
+[14.485s] [ext: omni.kit.window.file_exporter-1.0.29] startup
+[14.578s] [ext: omni.kit.widget.filter-1.1.3] startup
+[14.667s] [ext: omni.kit.widget.viewport-106.0.2] startup
+[14.830s] [ext: omni.kit.widget.stage-2.10.26] startup
+[15.027s] [ext: omni.kit.widget.live_session_management-1.2.18] startup
+[15.137s] [ext: omni.kit.viewport.window-106.0.8] startup
+[15.444s] [ext: omni.kit.stage_template.core-1.1.20] startup
+[15.549s] [ext: omni.graph.tools-1.77.0] startup
+[15.907s] [ext: omni.kit.window.cursor-1.1.2] startup
+[15.993s] [ext: omni.kit.viewport.utility-1.0.17] startup
+[16.090s] [ext: omni.kit.stage_templates-1.2.2] startup
+[16.181s] [ext: omni.kit.window.content_browser_registry-0.0.4] startup
+[16.268s] [ext: omni.kit.viewport.menubar.core-107.0.0] startup
+[16.531s] [ext: omni.kit.viewport.actions-105.2.8] startup
+[16.639s] [ext: omni.kit.window.file-1.3.52] startup
+[16.775s] [ext: omni.kit.widget.highlight_label-1.0.1] startup
+[16.896s] [ext: omni.inspect-1.0.1] startup
+[16.952s] [ext: omni.kit.window.content_browser-2.9.13] startup
+[17.092s] [ext: omni.kit.viewport.menubar.display-106.0.0] startup
+[17.203s] [ext: omni.kit.widget.graph-1.12.6] startup
+[17.373s] [ext: omni.usdphysics-106.0.16] startup
+[17.379s] [ext: omni.debugdraw-0.1.3] startup
+[17.464s] [ext: omni.kit.widget.searchfield-1.1.5] startup
+[17.581s] [ext: omni.kit.window.extensions-1.4.7] startup
+[17.723s] [ext: omni.usdphysics.ui-106.0.16] startup
+[17.851s] [ext: omni.kit.window.property-1.11.1] startup
+[17.971s] [ext: omni.graph.core-2.170.0] startup
+[17.978s] [ext: omni.kit.widget.text_editor-1.0.2] startup
+[18.062s] [ext: omni.kit.property.usd-3.21.26] startup
+[18.262s] [ext: omni.graph-1.135.0] startup
+[19.308s] [ext: omni.kvdb-106.0.16] startup
+[19.379s] [ext: omni.graph.ui-1.67.1] startup
+[19.746s] [ext: omni.graph.action_core-1.1.4] startup
+[19.849s] [ext: omni.localcache-106.0.16] startup
+[19.919s] [ext: omni.graph.action_nodes-1.21.3] startup
+[20.033s] [ext: omni.physx.foundation-106.0.16] startup
+[20.042s] [ext: omni.convexdecomposition-106.0.16] startup
+[20.145s] [ext: omni.graph.action-1.101.1] startup
+[20.286s] [ext: omni.physx.cooking-106.0.16] startup
+[20.466s] [ext: omni.kit.widget.toolbar-1.6.2] startup
+[20.649s] [ext: omni.kit.manipulator.transform-104.7.5] startup
+[20.749s] [ext: omni.physx-106.0.16] startup
+[20.853s] [ext: omni.kit.manipulator.tool.snap-1.4.5] startup
+[20.998s] [ext: omni.physx.stageupdate-106.0.16] startup
+[21.074s] [ext: omni.physx.commands-106.0.16] startup
+[21.209s] [ext: omni.ui_query-1.1.2] startup
+[21.268s] [ext: omni.graph.image.core-0.3.2] startup
+[21.275s] [ext: omni.physx.ui-106.0.16] startup
+[21.540s] [ext: omni.kit.ui_test-1.2.18] startup
+[21.622s] [ext: omni.graph.image.nodes-1.0.2] startup
+[21.627s] [ext: omni.physx.demos-106.0.16] startup
+[21.958s] [ext: omni.graph.ui_nodes-1.24.1] startup
+[22.071s] [ext: omni.graph.nodes-1.141.2] startup
+[22.214s] [ext: omni.physx.cct-106.0.16] startup
+[22.670s] [ext: omni.graph.bundle.action-2.0.4] startup
+[22.696s] [ext: omni.command.usd-1.0.3] startup
+[22.880s] [ext: omni.kit.numpy.common-0.1.2] startup
+[23.681s] [ext: omni.kit.property.material-1.9.3] startup
+[25.188s] [ext: omni.physx.graph-106.0.16] startup
+[25.509s] [ext: omni.kit.manipulator.selector-1.1.1] startup
+[25.980s] [ext: omni.isaac.dynamic_control-1.3.7] startup
+[27.307s] [ext: omni.kit.property.physx-106.0.16] startup
+[27.838s] [ext: omni.isaac.version-1.1.0] startup
+[27.908s] [ext: omni.kit.manipulator.viewport-107.0.0] startup
+[27.996s] [ext: omni.kit.viewport.manipulator.transform-106.0.0] startup
+[28.106s] [ext: omni.physics.tensors-106.0.16] startup
+[28.214s] [ext: omni.physx.vehicle-106.0.16] startup
+[28.479s] [ext: omni.isaac.nucleus-0.1.2] startup
+[28.480s] [ext: omni.fabric.commands-1.1.4] startup
+[28.600s] [ext: omni.kit.manipulator.prim.core-106.0.2] startup
+[28.756s] [ext: omni.physx.tensors-106.0.16] startup
+[28.767s] [ext: omni.warp.core-1.1.0] startup
+[29.317s] [ext: omni.kit.graph.delegate.default-1.2.2] startup
+[29.461s] [ext: omni.graph.visualization.nodes-2.1.1] startup
+[29.584s] [ext: omni.kit.manipulator.prim.fabric-106.0.1] startup
+[30.454s] [ext: omni.kit.manipulator.prim.usd-106.0.1] startup
+[30.564s] [ext: omni.isaac.core-3.12.0] startup
+[37.872s] [ext: omni.kit.graph.editor.core-1.5.3] startup
+[38.014s] [ext: omni.kit.graph.usd.commands-1.3.1] startup
+[38.125s] [ext: omni.kit.widget.material_preview-1.0.16] startup
+[38.232s] [ext: omni.kit.manipulator.prim-106.0.0] startup
+[38.238s] [ext: omni.kit.manipulator.selection-104.0.9] startup
+[38.335s] [ext: omni.kit.window.toolbar-1.6.1] startup
+[38.427s] [ext: omni.kit.widget.layers-1.7.9] startup
+[38.645s] [ext: omni.kit.window.material_graph-1.8.15] startup
+[39.138s] [ext: omni.graph.scriptnode-1.18.2] startup
+[39.254s] [ext: omni.kit.graph.delegate.modern-1.10.6] startup
+[39.465s] [ext: omni.sensors.tiled-0.0.3] startup
+[39.473s] [ext: omni.physx.supportui-106.0.16] startup
+[39.597s] [ext: omni.physx.telemetry-106.0.16] startup
+[39.695s] [ext: omni.physx.camera-106.0.16] startup
+[39.811s] [ext: omni.isaac.ui-0.15.1] startup
+[39.983s] [ext: omni.warp-1.1.0] startup
+[40.110s] [ext: omni.syntheticdata-0.6.7] startup
+[40.357s] [ext: omni.physx.bundle-106.0.16] startup
+[40.360s] [ext: omni.isaac.utils-1.0.1] startup
+[40.617s] [ext: omni.replicator.core-1.11.8] startup
+2026-05-21 18:27:38 [40,868ms] [Warning] [omni.replicator.core.scripts.annotators] Annotator PostProcessDispatch is already registered, overwriting annotator template
+[42.487s] [ext: omni.isaac.lula-3.0.1] startup
+[42.647s] [ext: omni.isaac.surface_gripper-1.0.1] startup
+[42.892s] [ext: omni.isaac.core_nodes-1.15.4] startup
+[43.185s] [ext: omni.isaac.cloner-0.8.1] startup
+[43.320s] [ext: omni.isaac.motion_generation-7.0.1] startup
+[43.760s] [ext: omni.isaac.manipulators-2.1.0] startup
+[44.054s] [ext: omni.kit.graph.widget.variables-2.1.0] startup
+[44.247s] [ext: omni.isaac.gym-0.11.3] startup
+[44.321s] [ext: omni.isaac.dofbot-0.3.2] startup
+[44.391s] [ext: omni.graph.window.core-1.107.1] startup
+[44.589s] [ext: omni.importer.mjcf-1.1.0] startup
+[44.721s] [ext: omni.isaac.menu-0.4.1] startup
+[44.818s] [ext: omni.graph.window.generic-1.23.1] startup
+[44.945s] [ext: omni.graph.window.action-1.25.2] startup
+[45.060s] [ext: omni.kit.actions.window-1.1.1] startup
+[45.203s] [ext: omni.kit.viewport.menubar.lighting-106.0.2] startup
+[45.331s] [ext: omni.isaac.wheeled_robots-2.1.3] startup
+[45.527s] [ext: omni.kit.ui.actions-1.0.1] startup
+[45.681s] [ext: omni.kit.hotkeys.window-1.4.5] startup
+[45.989s] [ext: omni.kit.selection-0.1.4] startup
+[46.070s] [ext: omni.kit.manipulator.camera-105.0.5] startup
+[46.199s] [ext: omni.kit.menu.common-1.1.5] startup
+[46.312s] [ext: omni.isaac.kit-1.10.0] startup
+[46.314s] [ext: omni.kit.menu.edit-1.1.19] startup
+[46.435s] [ext: omni.kit.menu.file-1.1.9] startup
+[46.567s] [ext: omni.isaac.franka-0.4.1] startup
+[46.645s] [ext: omni.kit.widget.stage_icons-1.0.3] startup
+[46.743s] [ext: omni.kit.profiler.window-2.2.1] startup
+2026-05-21 18:27:44 [47,547ms] [Warning] [omni.kit.profiler.window] remove _SpanInstance.__lt__ and use insort 'key' arg instead
+[47.665s] [ext: omni.kit.property.audio-1.0.11] startup
+[47.795s] [ext: omni.isaac.cortex-0.3.8] startup
+[47.865s] [ext: omni.kit.window.stage-2.5.9] startup
+[47.968s] [ext: omni.kit.property.geometry-1.3.0] startup
+[48.130s] [ext: omni.kit.property.camera-1.0.6] startup
+[48.242s] [ext: omni.sensors.nv.common-1.0.1] startup
+[48.266s] [ext: omni.kit.menu.stage-1.2.5] startup
+[48.358s] [ext: omni.isaac.debug_draw-0.7.1] startup
+[48.464s] [ext: omni.sensors.nv.wpm-1.0.0] startup
+[48.469s] [ext: omni.sensors.nv.materials-1.0.0] startup
+[48.477s] [ext: omni.isaac.range_sensor-3.0.1] startup
+[48.818s] [ext: omni.hydra.scene_api-0.1.2] startup
+[48.899s] [ext: omni.sensors.nv.radar-1.0.1] startup
+[48.909s] [ext: omni.sensors.nv.lidar-1.0.1] startup
+[48.918s] [ext: omni.kit.property.render-1.1.1] startup
+[49.005s] [ext: omni.kit.property.transform-1.5.1] startup
+[49.202s] [ext: omni.kit.property.light-1.0.8] startup
+[49.399s] [ext: omni.isaac.sensor-11.3.0] startup
+[49.786s] [ext: omni.isaac.block_world-1.0.0] startup
+[49.916s] [ext: omni.kit.property.bundle-1.2.11] startup
+[50.027s] [ext: omni.kit.property.isaac-0.2.3] startup
+[50.129s] [ext: omni.isaac.quadruped-1.4.5] startup
+[50.296s] [ext: omni.isaac.occupancy_map-1.0.1] startup
+[50.435s] [ext: omni.rtx.window.settings-0.6.15] startup
+[50.564s] [ext: omni.kit.widget.live-2.1.6] startup
+[50.666s] [ext: omni.kit.widget.calendar-1.0.8] startup
+[50.771s] [ext: omni.kit.property.layer-1.1.5] startup
+[50.872s] [ext: omni.kit.viewport.menubar.render-106.1.2] startup
+[51.031s] [ext: omni.kit.viewport.menubar.settings-106.0.0] startup
+[51.250s] [ext: omni.kit.viewport.rtx-104.0.1] startup
+[51.252s] [ext: omni.kit.widget.cache_indicator-2.0.8] startup
+[51.342s] [ext: omni.kit.widget.extended_searchfield-1.0.27] startup
+2026-05-21 18:27:48 [51,269ms] [Warning] [omni.kit.widget.cache_indicator.cache_state_menu] Unable to detect Omniverse Cache Server. Consider installing it for better IO performance.
+[51.557s] [ext: omni.kit.widget.timeline-105.0.1] startup
+[51.701s] [ext: omni.kit.window.commands-0.2.5] startup
+[51.798s] [ext: omni.kit.window.console-0.2.12] startup
+[51.966s] [ext: omni.kit.window.script_editor-1.7.6] startup
+[52.079s] [ext: omni.kit.menu.create-1.0.12] startup
+[52.197s] [ext: omni.kit.window.status_bar-0.1.6] startup
+[52.212s] [ext: omni.kit.window.title-1.1.3] startup
+2026-05-21 18:27:49 [52,226ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 18:27:49 [52,226ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 18:27:49 [52,232ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 18:27:49 [52,232ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+[52.309s] [ext: omni.replicator.isaac-1.15.0] startup
+[52.613s] [ext: omni.replicator.replicator_yaml-2.0.5] startup
+[53.290s] [ext: omni.rtx.settings.core-0.6.0] startup
+[53.479s] [ext: omni.kit.stage_column.payload-2.0.0] startup
+[53.578s] [ext: omni.isaac.scene_blox-0.1.1] startup
+[53.649s] [ext: omni.kit.stage_column.variant-1.0.13] startup
+[53.756s] [ext: semantics.schema.editor-0.3.4] startup
+[53.847s] [ext: semantics.schema.property-1.0.2] startup
+[53.930s] [ext: omni.kit.viewport.menubar.camera-105.1.8] startup
+[54.126s] [ext: omni.isaac.universal_robots-0.3.5] startup
+[54.199s] [ext: omni.isaac.cortex.sample_behaviors-1.0.5] startup
+[54.475s] [ext: omni.importer.urdf-1.14.1] startup
+[54.750s] [ext: omni.kit.window.stats-0.1.6] startup
+[54.864s] [ext: omni.isaac.sim.python-4.0.0] startup
+[54.869s] Simulation App Starting
+[124.089s] app ready
+Starting kit application with the following args:  ['/isaac-sim/exts/omni.isaac.kit/omni/isaac/kit/simulation_app.py', '/isaac-sim/apps/omni.isaac.sim.python.kit', '--/app/tokens/exe-path=/isaac-sim/kit', '--/persistent/app/viewport/displayOptions=3094', '--/rtx/materialDb/syncLoads=True', '--/rtx/hydra/materialSyncLoads=True', '--/omni.kit.plugin/syncUsdLoads=True', '--/app/renderer/resolution/width=1280', '--/app/renderer/resolution/height=720', '--/app/window/width=1440', '--/app/window/height=900', '--/renderer/multiGpu/enabled=True', '--/app/fastShutdown=True', '--ext-folder', '/isaac-sim/exts', '--ext-folder', '/isaac-sim/apps', '--/physics/cudaDevice=0', '--portable', '--no-window', '--/app/window/hideUi=1', '--allow-root']
+Passing the following args to the base kit application:  []
+ViewportTransformManipulatorExt on_startup
+Warp 1.1.0 initialized:
+   CUDA Toolkit 11.5, Driver 12.4
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA RTX A6000" (48 GiB, sm_86, mempool enabled)
+   Kernel cache:
+     /root/.cache/warp/1.1.0
+====================================================================================================
+[INSPECT] Opening scene: /nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e.usda
+====================================================================================================
+
+========== Root children ==========
+/World/KeyLight type= DistantLight
+/World/TopCamera type= Camera
+/World/Ground type= Cube
+/World/BedLeg_1 type= Cube
+/World/BedLeg_2 type= Cube
+/World/BedLeg_3 type= Cube
+/World/BedLeg_4 type= Cube
+/World/TopCameraBody type= Cube
+/World/LeftPedestal type= Cube
+/World/RightPedestal type= Cube
+/World/UR_Left_Base type= Cube
+/World/UR_Left_Shoulder type= Cube
+/World/UR_Left_Arm type= Cube
+/World/UR_Left_Forearm type= Cube
+/World/UR_Left_Tool type= Cube
+/World/UR_Right_Base type= Cube
+/World/UR_Right_Shoulder type= Cube
+/World/UR_Right_Arm type= Cube
+/World/UR_Right_Forearm type= Cube
+/World/UR_Right_Tool type= Cube
+/World/UR5e_Left_Real type= Xform
+/World/UR5e_Right_Real type= Xform
+/World/MedicalBed type= Xform
+/World/SkinPatch type= Cube
+/World/Wound_Mild type= Cube
+/World/Wound_Moderate type= Cube
+/World/Wound_Severe type= Cube
+/World/Wound_LabelStrip type= Cube
+/World/ToolTray type= Xform
+/World/MedicalMonitor type= Xform
+/World/TreatmentLamp type= Xform
+/World/DomeLight type= DomeLight
+/World/SunLight type= DistantLight
+
+========== UR5 root prims ==========
+/World/UR5e_Left_Real valid= True type= Xform
+/World/UR5e_Right_Real valid= True type= Xform
+
+========== All prims under RIGHT arm ==========
+/World/UR5e_Right_Real type= Xform schemas= []
+/World/UR5e_Right_Real/Looks type= Scope schemas= []
+/World/UR5e_Right_Real/Looks/material_Black type= Material schemas= []
+/World/UR5e_Right_Real/Looks/material_Black/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Right_Real/Looks/material_JointGrey type= Material schemas= []
+/World/UR5e_Right_Real/Looks/material_JointGrey/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Right_Real/Looks/material_URBlue type= Material schemas= []
+/World/UR5e_Right_Real/Looks/material_URBlue/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Right_Real/Looks/material_LinkGrey type= Material schemas= []
+/World/UR5e_Right_Real/Looks/material_LinkGrey/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Right_Real/world type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/world/base_joint type= PhysicsFixedJoint schemas= []
+/World/UR5e_Right_Real/root_joint type= PhysicsFixedJoint schemas= ['PhysicsArticulationRootAPI', 'PhysxArticulationAPI']
+/World/UR5e_Right_Real/base_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/base_link/base_link_base_fixed_joint type= PhysicsFixedJoint schemas= []
+/World/UR5e_Right_Real/base_link/base_link_base_link_inertia type= PhysicsFixedJoint schemas= []
+/World/UR5e_Right_Real/base type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/base_link_inertia type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/base_link_inertia/visuals type= Mesh schemas= []
+/World/UR5e_Right_Real/base_link_inertia/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/base_link_inertia/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/base_link_inertia/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Right_Real/base_link_inertia/shoulder_pan_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Right_Real/shoulder_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/shoulder_link/visuals type= Mesh schemas= []
+/World/UR5e_Right_Real/shoulder_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/shoulder_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/shoulder_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/shoulder_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Right_Real/shoulder_link/shoulder_lift_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Right_Real/upper_arm_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/upper_arm_link/visuals type= Mesh schemas= []
+/World/UR5e_Right_Real/upper_arm_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/upper_arm_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/upper_arm_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/upper_arm_link/visuals/material_3 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/upper_arm_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Right_Real/upper_arm_link/elbow_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Right_Real/forearm_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/forearm_link/visuals type= Mesh schemas= []
+/World/UR5e_Right_Real/forearm_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/forearm_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/forearm_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/forearm_link/visuals/material_3 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/forearm_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Right_Real/forearm_link/wrist_1_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Right_Real/wrist_1_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/wrist_1_link/visuals type= Mesh schemas= []
+/World/UR5e_Right_Real/wrist_1_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/wrist_1_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/wrist_1_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/wrist_1_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Right_Real/wrist_1_link/wrist_2_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Right_Real/wrist_2_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/wrist_2_link/visuals type= Mesh schemas= []
+/World/UR5e_Right_Real/wrist_2_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/wrist_2_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/wrist_2_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/wrist_2_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Right_Real/wrist_2_link/wrist_3_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Right_Real/wrist_3_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/wrist_3_link/visuals type= Mesh schemas= []
+/World/UR5e_Right_Real/wrist_3_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Right_Real/wrist_3_link/wrist_3_flange type= PhysicsFixedJoint schemas= []
+/World/UR5e_Right_Real/wrist_3_link/wrist_3_link_ft_frame type= PhysicsFixedJoint schemas= []
+/World/UR5e_Right_Real/flange type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/flange/flange_tool0 type= PhysicsFixedJoint schemas= []
+/World/UR5e_Right_Real/tool0 type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/ft_frame type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+
+Total right arm prims: 69
+
+========== All prims under LEFT arm ==========
+/World/UR5e_Left_Real type= Xform schemas= []
+/World/UR5e_Left_Real/Looks type= Scope schemas= []
+/World/UR5e_Left_Real/Looks/material_Black type= Material schemas= []
+/World/UR5e_Left_Real/Looks/material_Black/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Left_Real/Looks/material_JointGrey type= Material schemas= []
+/World/UR5e_Left_Real/Looks/material_JointGrey/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Left_Real/Looks/material_URBlue type= Material schemas= []
+/World/UR5e_Left_Real/Looks/material_URBlue/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Left_Real/Looks/material_LinkGrey type= Material schemas= []
+/World/UR5e_Left_Real/Looks/material_LinkGrey/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Left_Real/world type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/world/base_joint type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/root_joint type= PhysicsFixedJoint schemas= ['PhysicsArticulationRootAPI', 'PhysxArticulationAPI']
+/World/UR5e_Left_Real/base_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/base_link/base_link_base_fixed_joint type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/base_link/base_link_base_link_inertia type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/base type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/base_link_inertia type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/base_link_inertia/visuals type= Mesh schemas= []
+/World/UR5e_Left_Real/base_link_inertia/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/base_link_inertia/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/base_link_inertia/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Left_Real/base_link_inertia/shoulder_pan_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/shoulder_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/shoulder_link/visuals type= Mesh schemas= []
+/World/UR5e_Left_Real/shoulder_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/shoulder_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/shoulder_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/shoulder_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Left_Real/shoulder_link/shoulder_lift_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/upper_arm_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/upper_arm_link/visuals type= Mesh schemas= []
+/World/UR5e_Left_Real/upper_arm_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/upper_arm_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/upper_arm_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/upper_arm_link/visuals/material_3 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/upper_arm_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Left_Real/upper_arm_link/elbow_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/forearm_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/forearm_link/visuals type= Mesh schemas= []
+/World/UR5e_Left_Real/forearm_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/forearm_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/forearm_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/forearm_link/visuals/material_3 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/forearm_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Left_Real/forearm_link/wrist_1_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/wrist_1_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/wrist_1_link/visuals type= Mesh schemas= []
+/World/UR5e_Left_Real/wrist_1_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/wrist_1_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/wrist_1_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/wrist_1_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Left_Real/wrist_1_link/wrist_2_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/wrist_2_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/wrist_2_link/visuals type= Mesh schemas= []
+/World/UR5e_Left_Real/wrist_2_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/wrist_2_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/wrist_2_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/wrist_2_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Left_Real/wrist_2_link/wrist_3_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/wrist_3_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/wrist_3_link/visuals type= Mesh schemas= []
+/World/UR5e_Left_Real/wrist_3_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Left_Real/wrist_3_link/wrist_3_flange type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/wrist_3_link/wrist_3_link_ft_frame type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/flange type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/flange/flange_tool0 type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/tool0 type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/ft_frame type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+
+Total left arm prims: 69
+
+========== Keyword matched prims ==========
+/World/UR_Left_Base type= Cube schemas= []
+/World/UR_Left_Shoulder type= Cube schemas= []
+/World/UR_Left_Forearm type= Cube schemas= []
+/World/UR_Left_Tool type= Cube schemas= []
+/World/UR_Right_Base type= Cube schemas= []
+/World/UR_Right_Shoulder type= Cube schemas= []
+/World/UR_Right_Forearm type= Cube schemas= []
+/World/UR_Right_Tool type= Cube schemas= []
+/World/UR5e_Left_Real type= Xform schemas= []
+/World/UR5e_Left_Real/Looks type= Scope schemas= []
+/World/UR5e_Left_Real/Looks/material_Black type= Material schemas= []
+/World/UR5e_Left_Real/Looks/material_Black/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Left_Real/Looks/material_JointGrey type= Material schemas= []
+/World/UR5e_Left_Real/Looks/material_JointGrey/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Left_Real/Looks/material_URBlue type= Material schemas= []
+/World/UR5e_Left_Real/Looks/material_URBlue/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Left_Real/Looks/material_LinkGrey type= Material schemas= []
+/World/UR5e_Left_Real/Looks/material_LinkGrey/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Left_Real/world type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/world/base_joint type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/root_joint type= PhysicsFixedJoint schemas= ['PhysicsArticulationRootAPI', 'PhysxArticulationAPI']
+/World/UR5e_Left_Real/base_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/base_link/base_link_base_fixed_joint type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/base_link/base_link_base_link_inertia type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/base type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/base_link_inertia type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/base_link_inertia/visuals type= Mesh schemas= []
+/World/UR5e_Left_Real/base_link_inertia/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/base_link_inertia/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/base_link_inertia/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Left_Real/base_link_inertia/shoulder_pan_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/shoulder_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/shoulder_link/visuals type= Mesh schemas= []
+/World/UR5e_Left_Real/shoulder_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/shoulder_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/shoulder_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/shoulder_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Left_Real/shoulder_link/shoulder_lift_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/upper_arm_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/upper_arm_link/visuals type= Mesh schemas= []
+/World/UR5e_Left_Real/upper_arm_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/upper_arm_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/upper_arm_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/upper_arm_link/visuals/material_3 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/upper_arm_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Left_Real/upper_arm_link/elbow_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/forearm_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/forearm_link/visuals type= Mesh schemas= []
+/World/UR5e_Left_Real/forearm_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/forearm_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/forearm_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/forearm_link/visuals/material_3 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/forearm_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Left_Real/forearm_link/wrist_1_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/wrist_1_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/wrist_1_link/visuals type= Mesh schemas= []
+/World/UR5e_Left_Real/wrist_1_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/wrist_1_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/wrist_1_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/wrist_1_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Left_Real/wrist_1_link/wrist_2_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/wrist_2_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/wrist_2_link/visuals type= Mesh schemas= []
+/World/UR5e_Left_Real/wrist_2_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/wrist_2_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/wrist_2_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Left_Real/wrist_2_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Left_Real/wrist_2_link/wrist_3_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/wrist_3_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/wrist_3_link/visuals type= Mesh schemas= []
+/World/UR5e_Left_Real/wrist_3_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Left_Real/wrist_3_link/wrist_3_flange type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/wrist_3_link/wrist_3_link_ft_frame type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/flange type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/flange/flange_tool0 type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/tool0 type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Left_Real/ft_frame type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real type= Xform schemas= []
+/World/UR5e_Right_Real/Looks type= Scope schemas= []
+/World/UR5e_Right_Real/Looks/material_Black type= Material schemas= []
+/World/UR5e_Right_Real/Looks/material_Black/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Right_Real/Looks/material_JointGrey type= Material schemas= []
+/World/UR5e_Right_Real/Looks/material_JointGrey/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Right_Real/Looks/material_URBlue type= Material schemas= []
+/World/UR5e_Right_Real/Looks/material_URBlue/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Right_Real/Looks/material_LinkGrey type= Material schemas= []
+/World/UR5e_Right_Real/Looks/material_LinkGrey/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Right_Real/world type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/world/base_joint type= PhysicsFixedJoint schemas= []
+/World/UR5e_Right_Real/root_joint type= PhysicsFixedJoint schemas= ['PhysicsArticulationRootAPI', 'PhysxArticulationAPI']
+/World/UR5e_Right_Real/base_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/base_link/base_link_base_fixed_joint type= PhysicsFixedJoint schemas= []
+/World/UR5e_Right_Real/base_link/base_link_base_link_inertia type= PhysicsFixedJoint schemas= []
+/World/UR5e_Right_Real/base type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/base_link_inertia type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/base_link_inertia/visuals type= Mesh schemas= []
+/World/UR5e_Right_Real/base_link_inertia/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/base_link_inertia/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/base_link_inertia/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Right_Real/base_link_inertia/shoulder_pan_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Right_Real/shoulder_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/shoulder_link/visuals type= Mesh schemas= []
+/World/UR5e_Right_Real/shoulder_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/shoulder_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/shoulder_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/shoulder_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Right_Real/shoulder_link/shoulder_lift_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Right_Real/upper_arm_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/upper_arm_link/visuals type= Mesh schemas= []
+/World/UR5e_Right_Real/upper_arm_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/upper_arm_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/upper_arm_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/upper_arm_link/visuals/material_3 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/upper_arm_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Right_Real/upper_arm_link/elbow_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Right_Real/forearm_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/forearm_link/visuals type= Mesh schemas= []
+/World/UR5e_Right_Real/forearm_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/forearm_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/forearm_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/forearm_link/visuals/material_3 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/forearm_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Right_Real/forearm_link/wrist_1_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Right_Real/wrist_1_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/wrist_1_link/visuals type= Mesh schemas= []
+/World/UR5e_Right_Real/wrist_1_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/wrist_1_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/wrist_1_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/wrist_1_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Right_Real/wrist_1_link/wrist_2_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Right_Real/wrist_2_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/wrist_2_link/visuals type= Mesh schemas= []
+/World/UR5e_Right_Real/wrist_2_link/visuals/material_0 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/wrist_2_link/visuals/material_1 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/wrist_2_link/visuals/material_2 type= GeomSubset schemas= []
+/World/UR5e_Right_Real/wrist_2_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Right_Real/wrist_2_link/wrist_3_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Right_Real/wrist_3_link type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/wrist_3_link/visuals type= Mesh schemas= []
+/World/UR5e_Right_Real/wrist_3_link/collisions type= Mesh schemas= ['PhysicsCollisionAPI', 'PhysicsMeshCollisionAPI']
+/World/UR5e_Right_Real/wrist_3_link/wrist_3_flange type= PhysicsFixedJoint schemas= []
+/World/UR5e_Right_Real/wrist_3_link/wrist_3_link_ft_frame type= PhysicsFixedJoint schemas= []
+/World/UR5e_Right_Real/flange type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/flange/flange_tool0 type= PhysicsFixedJoint schemas= []
+/World/UR5e_Right_Real/tool0 type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/UR5e_Right_Real/ft_frame type= Xform schemas= ['PhysicsRigidBodyAPI', 'PhysicsMassAPI']
+/World/MedicalBed/BaseFront type= Cube schemas= []
+/World/MedicalBed/BaseRear type= Cube schemas= []
+/World/ToolTray type= Xform schemas= []
+/World/ToolTray/TrayPlate type= Cube schemas= []
+/World/ToolTray/TrayRimFront type= Cube schemas= []
+/World/ToolTray/TrayRimBack type= Cube schemas= []
+/World/ToolTray/TraySupport type= Cube schemas= []
+/World/ToolTray/TrayBase type= Cube schemas= []
+/World/ToolTray/MedicineBox type= Cube schemas= []
+/World/ToolTray/DressingPad type= Cube schemas= []
+/World/ToolTray/SprayNozzle type= Cube schemas= []
+/World/MedicalMonitor/Base type= Cube schemas= []
+/World/MedicalMonitor/ScreenBody type= Cube schemas= []
+/World/MedicalMonitor/ScreenFace type= Cube schemas= []
+
+Total keyword matched prims: 160
+
+========== Joint / articulation / rigid body candidates ==========
+/World/UR5e_Left_Real/Looks/material_JointGrey type= Material schemas= []
+/World/UR5e_Left_Real/Looks/material_JointGrey/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Left_Real/world/base_joint type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/root_joint type= PhysicsFixedJoint schemas= ['PhysicsArticulationRootAPI', 'PhysxArticulationAPI']
+/World/UR5e_Left_Real/base_link/base_link_base_fixed_joint type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/base_link/base_link_base_link_inertia type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/base_link_inertia/shoulder_pan_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/shoulder_link/shoulder_lift_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/upper_arm_link/elbow_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/forearm_link/wrist_1_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/wrist_1_link/wrist_2_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/wrist_2_link/wrist_3_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+/World/UR5e_Left_Real/wrist_3_link/wrist_3_flange type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/wrist_3_link/wrist_3_link_ft_frame type= PhysicsFixedJoint schemas= []
+/World/UR5e_Left_Real/flange/flange_tool0 type= PhysicsFixedJoint schemas= []
+/World/UR5e_Right_Real/Looks/material_JointGrey type= Material schemas= []
+/World/UR5e_Right_Real/Looks/material_JointGrey/Shader type= Shader schemas= ['NodeDefAPI']
+/World/UR5e_Right_Real/world/base_joint type= PhysicsFixedJoint schemas= []
+/World/UR5e_Right_Real/root_joint type= PhysicsFixedJoint schemas= ['PhysicsArticulationRootAPI', 'PhysxArticulationAPI']
+/World/UR5e_Right_Real/base_link/base_link_base_fixed_joint type= PhysicsFixedJoint schemas= []
+/World/UR5e_Right_Real/base_link/base_link_base_link_inertia type= PhysicsFixedJoint schemas= []
+/World/UR5e_Right_Real/base_link_inertia/shoulder_pan_joint type= PhysicsRevoluteJoint schemas= ['PhysxJointAPI', 'PhysicsJointStateAPI:angular', 'PhysicsDriveAPI:angular']
+2026-05-21 18:29:01 [124,629ms] [Warning] [omni.kit.imgui_renderer.plugin] _createExtendCursor: No windowing.
+2026-05-21 18:29:01 [124,629ms] [Warning] [omni.kit.imgui_renderer.plugin] _createExtendCursor: No windowing.
+[129.877s] Simulation App Startup Complete
+[130.320s] Simulation App Shutting Down

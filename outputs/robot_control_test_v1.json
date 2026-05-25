@@ -1,0 +1,40 @@
+{
+  "scene_path": "/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e.usda",
+  "right_root": "/World/UR5e_Right_Real",
+  "left_root": "/World/UR5e_Left_Real",
+  "status": "success_robot_moved",
+  "right_num_dof": 6,
+  "right_dof_names": [
+    "shoulder_pan_joint",
+    "shoulder_lift_joint",
+    "elbow_joint",
+    "wrist_1_joint",
+    "wrist_2_joint",
+    "wrist_3_joint"
+  ],
+  "current_positions": [
+    1.9157040398454228e-08,
+    1.0505733371246606e-05,
+    2.6802752017829334e-07,
+    9.450785114495375e-07,
+    4.6524785801693724e-08,
+    -1.3320500258373613e-10
+  ],
+  "target_positions": [
+    0.18000002205371857,
+    -0.11998949199914932,
+    0.12000026553869247,
+    -0.04999905452132225,
+    0.05000004544854164,
+    0.07999999821186066
+  ],
+  "final_positions": [
+    0.18000002205371857,
+    -0.11997911334037781,
+    0.12000061571598053,
+    -0.04999817535281181,
+    0.05000009387731552,
+    0.07999999821186066
+  ],
+  "movement_norm": 0.2694392502307892
+}

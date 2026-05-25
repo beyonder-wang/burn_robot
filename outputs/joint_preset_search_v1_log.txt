@@ -1,0 +1,359 @@
+[Info] [carb] Logging to file: /isaac-sim/kit/logs/Kit/Isaac-Sim/4.0/kit_20260521_190558.log
+2026-05-21 19:05:58 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available.
+[0.206s] [ext: omni.kit.async_engine-0.0.0] startup
+[1.351s] [ext: omni.stats-0.0.0] startup
+[1.433s] [ext: omni.client-1.1.0] startup
+[1.630s] [ext: omni.datastore-0.0.0] startup
+[1.631s] [ext: omni.blobkey-1.1.0] startup
+[1.632s] [ext: omni.ujitso.default-1.0.0] startup
+[1.633s] [ext: omni.hsscclient-0.0.0] startup
+[1.734s] [ext: omni.rtx.shadercache.vulkan-1.0.0] startup
+[1.962s] [ext: omni.assets.plugins-0.0.0] startup
+[1.967s] [ext: omni.gpu_foundation-0.0.0] startup
+[2.195s] [ext: carb.windowing.plugins-1.0.0] startup
+2026-05-21 19:06:00 [2,050ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:06:00 [2,050ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+[2.198s] [ext: omni.kit.renderer.init-0.0.0] startup
+2026-05-21 19:06:00 [2,110ms] [Warning] [omni.platforminfo.plugin] failed to open the default display.  Can't verify X Server version.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 550.144.03    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA RTX A6000                 | Yes: 0 |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2230      | 1435de0e.. |
+|     |                                  |        |     |            | 1a        |            |
+|=============================================================================================|
+| OS: 22.04.3 LTS (Jammy Jellyfish) ubuntu, Version: 22.04.3, Kernel: 6.8.0-106-generic
+| Processor: Intel(R) Xeon(R) Gold 6240 CPU @ 2.60GHz | Cores: 36 | Logical: 72
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 515614 | Free Memory: 356445
+| Total Page/Swap (MB): 1951 | Free Page/Swap: 0
+|---------------------------------------------------------------------------------------------|
+2026-05-21 19:06:01 [3,252ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+[3.996s] [ext: omni.kit.pipapi-0.0.0] startup
+[4.151s] [ext: omni.kit.pip_archive-0.0.0] startup
+[4.313s] [ext: omni.pip.compute-1.3.1] startup
+[4.481s] [ext: omni.pip.cloud-1.1.3] startup
+[4.697s] [ext: omni.isaac.core_archive-2.3.0] startup
+[4.975s] [ext: omni.isaac.ml_archive-2.0.1] startup
+[5.176s] [ext: omni.mtlx-0.1.0] startup
+[5.286s] [ext: omni.usd.config-1.0.3] startup
+[5.446s] [ext: omni.gpucompute.plugins-0.0.0] startup
+[5.447s] [ext: omni.usd.libs-1.0.0] startup
+[5.605s] [ext: omni.kit.telemetry-0.5.0] startup
+[5.910s] [ext: omni.kit.loop-isaac-1.2.0] startup
+[6.088s] [ext: omni.kit.test-0.0.0] startup
+[7.293s] [ext: omni.appwindow-1.1.8] startup
+2026-05-21 19:06:05 [7,147ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:06:05 [7,147ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+[7.428s] [ext: omni.kit.renderer.core-1.0.1] startup
+2026-05-21 19:06:05 [7,283ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:06:05 [7,283ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 19:06:05 [7,297ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:06:05 [7,297ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+[7.688s] [ext: omni.kit.renderer.capture-0.0.0] startup
+[7.966s] [ext: omni.kit.renderer.imgui-1.0.1] startup
+2026-05-21 19:06:06 [7,827ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:06:06 [7,827ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 19:06:06 [7,836ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:06:06 [7,836ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 19:06:06 [7,838ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:06:06 [7,838ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+[8.392s] [ext: omni.ui-2.23.11] startup
+[8.557s] [ext: omni.kit.mainwindow-1.0.3] startup
+[8.755s] [ext: carb.audio-0.1.0] startup
+[8.767s] [ext: omni.uiaudio-1.0.0] startup
+[8.918s] [ext: omni.kit.uiapp-0.0.0] startup
+[8.919s] [ext: omni.usd.schema.forcefield-106.0.16] startup
+[10.264s] [ext: omni.usd.schema.scene.visualization-2.0.2] startup
+[10.525s] [ext: omni.usd.schema.audio-0.0.0] startup
+[10.743s] [ext: omni.usd.schema.semantics-0.0.0] startup
+[11.117s] [ext: omni.usd.schema.anim-0.0.0] startup
+[11.631s] [ext: omni.usd.schema.omnigraph-1.0.0] startup
+[11.899s] [ext: omni.usd.schema.physx-106.0.16] startup
+[12.278s] [ext: omni.anim.navigation.schema-106.0.2] startup
+[12.577s] [ext: omni.usd.schema.omniscripting-1.0.0] startup
+[12.820s] [ext: omni.anim.graph.schema-106.0.2] startup
+[13.089s] [ext: omni.usd.schema.geospatial-0.0.0] startup
+[13.282s] [ext: omni.usd.schema.isaac-2.0.2] startup
+[13.784s] [ext: omni.kit.window.popup_dialog-2.0.24] startup
+[13.994s] [ext: omni.graph.exec-0.9.3] startup
+[13.996s] [ext: omni.kit.widget.nucleus_connector-1.1.5] startup
+[14.165s] [ext: omni.kit.usd_undo-0.1.8] startup
+[14.322s] [ext: omni.kit.exec.core-0.13.0] startup
+[14.572s] [ext: omni.usd_resolver-1.0.0] startup
+[14.675s] [ext: omni.resourcemonitor-105.0.1] startup
+[14.858s] [ext: omni.kit.actions.core-1.0.0] startup
+[15.044s] [ext: omni.activity.core-1.0.1] startup
+[15.237s] [ext: omni.usd.core-1.2.11] startup
+[15.246s] [ext: omni.timeline-1.0.10] startup
+[15.387s] [ext: omni.kit.commands-1.4.9] startup
+[15.631s] [ext: usdrt.scenegraph-7.4.8] startup
+[16.501s] [ext: omni.kit.audiodeviceenum-1.0.1] startup
+[16.658s] [ext: omni.hydra.usdrt_delegate-7.4.7] startup
+[16.868s] [ext: omni.hydra.scene_delegate-0.3.3] startup
+[16.881s] [ext: omni.usd-1.10.39] startup
+[17.583s] [ext: omni.kit.widget.nucleus_info-1.0.2] startup
+[17.780s] [ext: omni.kit.notification_manager-1.0.8] startup
+[17.966s] [ext: omni.kit.clipboard-1.0.3] startup
+[18.135s] [ext: omni.kit.widget.path_field-2.0.9] startup
+[18.309s] [ext: omni.kit.helper.file_utils-0.1.7] startup
+[18.536s] [ext: omni.kit.search_core-1.0.5] startup
+[18.695s] [ext: omni.kit.widget.context_menu-1.2.1] startup
+[18.872s] [ext: omni.kit.widget.browser_bar-2.0.9] startup
+[19.105s] [ext: omni.kit.widget.filebrowser-2.3.47] startup
+[19.351s] [ext: omni.kit.collaboration.telemetry-1.0.0] startup
+[19.618s] [ext: omni.kit.widget.options_menu-1.1.4] startup
+[19.813s] [ext: omni.kit.widget.search_delegate-1.0.4] startup
+[20.018s] [ext: omni.ui.scene-1.9.3] startup
+[20.156s] [ext: omni.kit.widget.options_button-1.0.2] startup
+[20.343s] [ext: omni.iray.libs-0.0.0] startup
+[20.361s] [ext: omni.ujitso.processor.texture-1.0.0] startup
+[20.364s] [ext: omni.kit.window.filepicker-2.10.32] startup
+[20.831s] [ext: omni.kit.collaboration.channel_manager-1.0.11] startup
+[21.070s] [ext: omni.mdl.neuraylib-0.2.4] startup
+[21.238s] [ext: omni.ujitso.client-0.0.0] startup
+[21.239s] [ext: omni.mdl-52.0.1] startup
+[21.986s] [ext: omni.kit.window.file_importer-1.1.11] startup
+[22.260s] [ext: omni.kit.usd.layers-2.1.30] startup
+[22.595s] [ext: omni.volume-0.5.0] startup
+[22.715s] [ext: omni.kit.menu.utils-1.5.23] startup
+[23.401s] [ext: omni.kit.context_menu-1.8.0] startup
+[23.644s] [ext: omni.hydra.rtx-0.2.0] startup
+[23.682s] [ext: omni.kit.material.library-1.4.0] startup
+[23.903s] [ext: omni.hydra.engine.stats-1.0.1] startup
+[24.087s] [ext: omni.kit.widget.searchable_combobox-1.0.5] startup
+[24.254s] [ext: omni.kit.viewport.registry-104.0.6] startup
+[24.450s] [ext: omni.kit.raycast.query-1.0.5] startup
+[24.749s] [ext: omni.kit.primitive.mesh-1.0.16] startup
+[25.085s] [ext: omni.kit.widget.settings-1.1.0] startup
+[25.301s] [ext: omni.kit.widget.prompt-1.0.7] startup
+[25.516s] [ext: omni.kit.collaboration.presence_layer-1.0.8] startup
+[25.739s] [ext: omni.kit.hotkeys.core-1.3.3] startup
+[25.740s] [ext: omni.kit.window.preferences-1.5.1] startup
+[26.371s] [ext: omni.kit.widget.live_session_management.ui-1.0.1] startup
+[26.688s] [ext: omni.kit.window.drop_support-1.0.1] startup
+[26.877s] [ext: omni.kit.hydra_texture-1.2.6] startup
+[27.271s] [ext: omni.kit.window.file_exporter-1.0.29] startup
+[27.492s] [ext: omni.kit.widget.filter-1.1.3] startup
+[27.724s] [ext: omni.kit.widget.viewport-106.0.2] startup
+[28.056s] [ext: omni.kit.widget.stage-2.10.26] startup
+[28.455s] [ext: omni.kit.widget.live_session_management-1.2.18] startup
+[28.690s] [ext: omni.kit.viewport.window-106.0.8] startup
+[29.236s] [ext: omni.kit.stage_template.core-1.1.20] startup
+[29.440s] [ext: omni.graph.tools-1.77.0] startup
+[30.203s] [ext: omni.kit.window.cursor-1.1.2] startup
+[30.389s] [ext: omni.kit.viewport.utility-1.0.17] startup
+[30.703s] [ext: omni.kit.stage_templates-1.2.2] startup
+[30.929s] [ext: omni.kit.window.content_browser_registry-0.0.4] startup
+[31.208s] [ext: omni.kit.viewport.menubar.core-107.0.0] startup
+[31.718s] [ext: omni.kit.viewport.actions-105.2.8] startup
+[31.943s] [ext: omni.kit.window.file-1.3.52] startup
+[32.192s] [ext: omni.kit.widget.highlight_label-1.0.1] startup
+[32.400s] [ext: omni.inspect-1.0.1] startup
+[32.554s] [ext: omni.kit.window.content_browser-2.9.13] startup
+[33.089s] [ext: omni.kit.viewport.menubar.display-106.0.0] startup
+[33.348s] [ext: omni.kit.widget.graph-1.12.6] startup
+[33.606s] [ext: omni.usdphysics-106.0.16] startup
+[33.612s] [ext: omni.debugdraw-0.1.3] startup
+[33.787s] [ext: omni.kit.widget.searchfield-1.1.5] startup
+[34.003s] [ext: omni.kit.window.extensions-1.4.7] startup
+[34.333s] [ext: omni.usdphysics.ui-106.0.16] startup
+[34.545s] [ext: omni.kit.window.property-1.11.1] startup
+[34.750s] [ext: omni.graph.core-2.170.0] startup
+[34.758s] [ext: omni.kit.widget.text_editor-1.0.2] startup
+[35.001s] [ext: omni.kit.property.usd-3.21.26] startup
+[35.634s] [ext: omni.graph-1.135.0] startup
+[37.964s] [ext: omni.kvdb-106.0.16] startup
+[38.494s] [ext: omni.graph.ui-1.67.1] startup
+[40.323s] [ext: omni.graph.action_core-1.1.4] startup
+[41.130s] [ext: omni.localcache-106.0.16] startup
+[41.739s] [ext: omni.graph.action_nodes-1.21.3] startup
+[42.432s] [ext: omni.physx.foundation-106.0.16] startup
+[42.439s] [ext: omni.convexdecomposition-106.0.16] startup
+[43.172s] [ext: omni.graph.action-1.101.1] startup
+[44.137s] [ext: omni.physx.cooking-106.0.16] startup
+[44.987s] [ext: omni.kit.widget.toolbar-1.6.2] startup
+[46.019s] [ext: omni.kit.manipulator.transform-104.7.5] startup
+[46.669s] [ext: omni.physx-106.0.16] startup
+[47.583s] [ext: omni.kit.manipulator.tool.snap-1.4.5] startup
+[48.828s] [ext: omni.physx.stageupdate-106.0.16] startup
+[49.551s] [ext: omni.physx.commands-106.0.16] startup
+[50.188s] [ext: omni.ui_query-1.1.2] startup
+[50.870s] [ext: omni.graph.image.core-0.3.2] startup
+[50.877s] [ext: omni.physx.ui-106.0.16] startup
+[51.933s] [ext: omni.kit.ui_test-1.2.18] startup
+[52.615s] [ext: omni.graph.image.nodes-1.0.2] startup
+[52.618s] [ext: omni.physx.demos-106.0.16] startup
+[53.707s] [ext: omni.graph.ui_nodes-1.24.1] startup
+[54.635s] [ext: omni.graph.nodes-1.141.2] startup
+[55.707s] [ext: omni.physx.cct-106.0.16] startup
+[58.412s] [ext: omni.graph.bundle.action-2.0.4] startup
+[58.444s] [ext: omni.command.usd-1.0.3] startup
+[59.817s] [ext: omni.kit.numpy.common-0.1.2] startup
+[61.445s] [ext: omni.kit.property.material-1.9.3] startup
+[62.699s] [ext: omni.physx.graph-106.0.16] startup
+[63.861s] [ext: omni.kit.manipulator.selector-1.1.1] startup
+[65.352s] [ext: omni.isaac.dynamic_control-1.3.7] startup
+[68.389s] [ext: omni.kit.property.physx-106.0.16] startup
+[71.630s] [ext: omni.isaac.version-1.1.0] startup
+[72.191s] [ext: omni.kit.manipulator.viewport-107.0.0] startup
+[72.777s] [ext: omni.kit.viewport.manipulator.transform-106.0.0] startup
+[73.629s] [ext: omni.physics.tensors-106.0.16] startup
+[74.602s] [ext: omni.physx.vehicle-106.0.16] startup
+[76.366s] [ext: omni.isaac.nucleus-0.1.2] startup
+[76.367s] [ext: omni.fabric.commands-1.1.4] startup
+[77.152s] [ext: omni.kit.manipulator.prim.core-106.0.2] startup
+[78.399s] [ext: omni.physx.tensors-106.0.16] startup
+[78.409s] [ext: omni.warp.core-1.1.0] startup
+[80.660s] [ext: omni.kit.graph.delegate.default-1.2.2] startup
+[82.523s] [ext: omni.graph.visualization.nodes-2.1.1] startup
+[83.687s] [ext: omni.kit.manipulator.prim.fabric-106.0.1] startup
+[85.738s] [ext: omni.kit.manipulator.prim.usd-106.0.1] startup
+[87.125s] [ext: omni.isaac.core-3.12.0] startup
+[136.070s] [ext: omni.kit.graph.editor.core-1.5.3] startup
+[136.839s] [ext: omni.kit.graph.usd.commands-1.3.1] startup
+[137.672s] [ext: omni.kit.widget.material_preview-1.0.16] startup
+[138.329s] [ext: omni.kit.manipulator.prim-106.0.0] startup
+[138.333s] [ext: omni.kit.manipulator.selection-104.0.9] startup
+[139.318s] [ext: omni.kit.window.toolbar-1.6.1] startup
+[140.182s] [ext: omni.kit.widget.layers-1.7.9] startup
+[141.468s] [ext: omni.kit.window.material_graph-1.8.15] startup
+[143.758s] [ext: omni.graph.scriptnode-1.18.2] startup
+[144.670s] [ext: omni.kit.graph.delegate.modern-1.10.6] startup
+[146.295s] [ext: omni.sensors.tiled-0.0.3] startup
+[146.301s] [ext: omni.physx.supportui-106.0.16] startup
+[147.387s] [ext: omni.physx.telemetry-106.0.16] startup
+[147.941s] [ext: omni.physx.camera-106.0.16] startup
+[148.865s] [ext: omni.isaac.ui-0.15.1] startup
+[150.188s] [ext: omni.warp-1.1.0] startup
+[151.111s] [ext: omni.syntheticdata-0.6.7] startup
+[152.081s] [ext: omni.physx.bundle-106.0.16] startup
+[152.089s] [ext: omni.isaac.utils-1.0.1] startup
+[153.842s] [ext: omni.replicator.core-1.11.8] startup
+2026-05-21 19:08:33 [155,229ms] [Warning] [omni.replicator.core.scripts.annotators] Annotator PostProcessDispatch is already registered, overwriting annotator template
+[160.780s] [ext: omni.isaac.lula-3.0.1] startup
+[161.995s] [ext: omni.isaac.surface_gripper-1.0.1] startup
+[163.134s] [ext: omni.isaac.core_nodes-1.15.4] startup
+[164.279s] [ext: omni.isaac.cloner-0.8.1] startup
+[165.179s] [ext: omni.isaac.motion_generation-7.0.1] startup
+[166.555s] [ext: omni.isaac.manipulators-2.1.0] startup
+[168.067s] [ext: omni.kit.graph.widget.variables-2.1.0] startup
+[169.628s] [ext: omni.isaac.gym-0.11.3] startup
+[170.310s] [ext: omni.isaac.dofbot-0.3.2] startup
+[170.955s] [ext: omni.graph.window.core-1.107.1] startup
+[171.931s] [ext: omni.importer.mjcf-1.1.0] startup
+[173.378s] [ext: omni.isaac.menu-0.4.1] startup
+[174.258s] [ext: omni.graph.window.generic-1.23.1] startup
+[175.089s] [ext: omni.graph.window.action-1.25.2] startup
+[175.937s] [ext: omni.kit.actions.window-1.1.1] startup
+[177.353s] [ext: omni.kit.viewport.menubar.lighting-106.0.2] startup
+[178.467s] [ext: omni.isaac.wheeled_robots-2.1.3] startup
+[180.412s] [ext: omni.kit.ui.actions-1.0.1] startup
+[181.778s] [ext: omni.kit.hotkeys.window-1.4.5] startup
+[183.990s] [ext: omni.kit.selection-0.1.4] startup
+[184.773s] [ext: omni.kit.manipulator.camera-105.0.5] startup
+[185.427s] [ext: omni.kit.menu.common-1.1.5] startup
+[186.344s] [ext: omni.isaac.kit-1.10.0] startup
+[186.345s] [ext: omni.kit.menu.edit-1.1.19] startup
+[187.463s] [ext: omni.kit.menu.file-1.1.9] startup
+[188.588s] [ext: omni.isaac.franka-0.4.1] startup
+[189.246s] [ext: omni.kit.widget.stage_icons-1.0.3] startup
+[189.998s] [ext: omni.kit.profiler.window-2.2.1] startup
+2026-05-21 19:09:12 [193,880ms] [Warning] [omni.kit.profiler.window] remove _SpanInstance.__lt__ and use insort 'key' arg instead
+[194.466s] [ext: omni.kit.property.audio-1.0.11] startup
+[195.727s] [ext: omni.isaac.cortex-0.3.8] startup
+[196.387s] [ext: omni.kit.window.stage-2.5.9] startup
+[197.341s] [ext: omni.kit.property.geometry-1.3.0] startup
+[198.453s] [ext: omni.kit.property.camera-1.0.6] startup
+[199.511s] [ext: omni.sensors.nv.common-1.0.1] startup
+[199.555s] [ext: omni.kit.menu.stage-1.2.5] startup
+[200.348s] [ext: omni.isaac.debug_draw-0.7.1] startup
+[201.298s] [ext: omni.sensors.nv.wpm-1.0.0] startup
+[201.304s] [ext: omni.sensors.nv.materials-1.0.0] startup
+[201.316s] [ext: omni.isaac.range_sensor-3.0.1] startup
+[203.732s] [ext: omni.hydra.scene_api-0.1.2] startup
+[204.579s] [ext: omni.sensors.nv.radar-1.0.1] startup
+[204.591s] [ext: omni.sensors.nv.lidar-1.0.1] startup
+[204.599s] [ext: omni.kit.property.render-1.1.1] startup
+[205.449s] [ext: omni.kit.property.transform-1.5.1] startup
+[206.621s] [ext: omni.kit.property.light-1.0.8] startup
+[207.754s] [ext: omni.isaac.sensor-11.3.0] startup
+[209.521s] [ext: omni.isaac.block_world-1.0.0] startup
+[210.424s] [ext: omni.kit.property.bundle-1.2.11] startup
+[211.357s] [ext: omni.kit.property.isaac-0.2.3] startup
+[212.250s] [ext: omni.isaac.quadruped-1.4.5] startup
+[213.758s] [ext: omni.isaac.occupancy_map-1.0.1] startup
+[214.933s] [ext: omni.rtx.window.settings-0.6.15] startup
+[215.738s] [ext: omni.kit.widget.live-2.1.6] startup
+[216.644s] [ext: omni.kit.widget.calendar-1.0.8] startup
+[217.644s] [ext: omni.kit.property.layer-1.1.5] startup
+[218.244s] [ext: omni.kit.viewport.menubar.render-106.1.2] startup
+[219.168s] [ext: omni.kit.viewport.menubar.settings-106.0.0] startup
+[220.462s] [ext: omni.kit.viewport.rtx-104.0.1] startup
+[220.462s] [ext: omni.kit.widget.cache_indicator-2.0.8] startup
+[221.395s] [ext: omni.kit.widget.extended_searchfield-1.0.27] startup
+2026-05-21 19:09:39 [221,253ms] [Warning] [omni.kit.widget.cache_indicator.cache_state_menu] Unable to detect Omniverse Cache Server. Consider installing it for better IO performance.
+[222.766s] [ext: omni.kit.widget.timeline-105.0.1] startup
+[223.735s] [ext: omni.kit.window.commands-0.2.5] startup
+[224.699s] [ext: omni.kit.window.console-0.2.12] startup
+[225.794s] [ext: omni.kit.window.script_editor-1.7.6] startup
+[226.905s] [ext: omni.kit.menu.create-1.0.12] startup
+[228.008s] [ext: omni.kit.window.status_bar-0.1.6] startup
+[228.024s] [ext: omni.kit.window.title-1.1.3] startup
+2026-05-21 19:09:47 [228,871ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:09:47 [228,871ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 19:09:47 [228,877ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:09:47 [228,877ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+[229.026s] [ext: omni.replicator.isaac-1.15.0] startup
+[231.371s] [ext: omni.replicator.replicator_yaml-2.0.5] startup
+[233.527s] [ext: omni.rtx.settings.core-0.6.0] startup
+[235.800s] [ext: omni.kit.stage_column.payload-2.0.0] startup
+[236.481s] [ext: omni.isaac.scene_blox-0.1.1] startup
+[236.927s] [ext: omni.kit.stage_column.variant-1.0.13] startup
+[237.602s] [ext: semantics.schema.editor-0.3.4] startup
+[238.420s] [ext: semantics.schema.property-1.0.2] startup
+[239.136s] [ext: omni.kit.viewport.menubar.camera-105.1.8] startup
+[240.339s] [ext: omni.isaac.universal_robots-0.3.5] startup
+[240.990s] [ext: omni.isaac.cortex.sample_behaviors-1.0.5] startup
+[241.887s] [ext: omni.importer.urdf-1.14.1] startup
+[243.677s] [ext: omni.kit.window.stats-0.1.6] startup
+[244.724s] [ext: omni.isaac.sim.python-4.0.0] startup
+[244.734s] Simulation App Starting
+[311.287s] app ready
+2026-05-21 19:11:10 [311,925ms] [Warning] [omni.kit.imgui_renderer.plugin] _createExtendCursor: No windowing.
+2026-05-21 19:11:10 [311,925ms] [Warning] [omni.kit.imgui_renderer.plugin] _createExtendCursor: No windowing.
+[316.989s] Simulation App Startup Complete
+2026-05-21 19:12:54 [416,076ms] [Warning] [omni.fabric.plugin] No source has valid data array=0x23fa74c0 usdValid=0 cpuValid=0
+2026-05-21 19:12:54 [416,203ms] [Warning] [omni.fabric.plugin] No source has valid data array=0x2449c960 usdValid=0 cpuValid=0
+2026-05-21 19:12:55 [416,613ms] [Warning] [omni.syntheticdata.plugin] OgnSdPostRenderVarToHost : rendervar copy from texture directly to host buffer is counter-performant. Please use copy from texture to device buffer first.
+2026-05-21 19:12:55 [416,680ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:12:55 [416,680ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 19:12:55 [416,795ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:12:55 [416,795ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 19:12:55 [416,921ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:12:55 [416,921ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 19:12:55 [417,011ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:12:55 [417,011ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 19:12:55 [417,126ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:12:55 [417,126ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 19:12:55 [417,221ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:12:55 [417,221ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 19:12:55 [417,342ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:12:55 [417,342ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 19:12:55 [417,436ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:12:55 [417,436ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 19:12:55 [417,544ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:12:55 [417,544ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 19:12:56 [417,659ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:12:56 [417,659ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 19:12:56 [417,711ms] [Warning] [omni.fabric.plugin] removePath called on non-existent path /Render/PostProcess/SDGPipeline/RenderProduct_Replicator_PostProcessDispatch 
+
+2026-05-21 19:12:56 [417,722ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-21 19:12:56 [417,722ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-21 19:12:56 [418,398ms] [Warning] [omni.usd] Unexpected reference count of 4 for UsdStage '/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e.usda' while being closed in UsdContext (this may indicate it is still resident in memory).
+[418.775s] Simulation App Shutting Down

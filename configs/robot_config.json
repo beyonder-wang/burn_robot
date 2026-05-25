@@ -1,0 +1,64 @@
+{
+  "robot_config_version": "v1.0",
+
+  "scene_path": "/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e.usda",
+
+  "right_arm": {
+    "name": "UR5e_Right_Real",
+    "root_path": "/World/UR5e_Right_Real",
+    "end_effector_path": "/World/UR5e_Right_Real/tool0",
+    "flange_path": "/World/UR5e_Right_Real/flange",
+    "wrist_3_link_path": "/World/UR5e_Right_Real/wrist_3_link",
+
+    "joint_order": [
+      "shoulder_pan_joint",
+      "shoulder_lift_joint",
+      "elbow_joint",
+      "wrist_1_joint",
+      "wrist_2_joint",
+      "wrist_3_joint"
+    ],
+
+    "joint_paths": {
+      "shoulder_pan_joint": "/World/UR5e_Right_Real/base_link_inertia/shoulder_pan_joint",
+      "shoulder_lift_joint": "/World/UR5e_Right_Real/shoulder_link/shoulder_lift_joint",
+      "elbow_joint": "/World/UR5e_Right_Real/upper_arm_link/elbow_joint",
+      "wrist_1_joint": "/World/UR5e_Right_Real/forearm_link/wrist_1_joint",
+      "wrist_2_joint": "/World/UR5e_Right_Real/wrist_1_link/wrist_2_joint",
+      "wrist_3_joint": "/World/UR5e_Right_Real/wrist_2_link/wrist_3_joint"
+    }
+  },
+
+  "left_arm": {
+    "name": "UR5e_Left_Real",
+    "root_path": "/World/UR5e_Left_Real",
+    "end_effector_path": "/World/UR5e_Left_Real/tool0",
+    "flange_path": "/World/UR5e_Left_Real/flange",
+    "wrist_3_link_path": "/World/UR5e_Left_Real/wrist_3_link",
+
+    "joint_order": [
+      "shoulder_pan_joint",
+      "shoulder_lift_joint",
+      "elbow_joint",
+      "wrist_1_joint",
+      "wrist_2_joint",
+      "wrist_3_joint"
+    ],
+
+    "joint_paths": {
+      "shoulder_pan_joint": "/World/UR5e_Left_Real/base_link_inertia/shoulder_pan_joint",
+      "shoulder_lift_joint": "/World/UR5e_Left_Real/shoulder_link/shoulder_lift_joint",
+      "elbow_joint": "/World/UR5e_Left_Real/upper_arm_link/elbow_joint",
+      "wrist_1_joint": "/World/UR5e_Left_Real/forearm_link/wrist_1_joint",
+      "wrist_2_joint": "/World/UR5e_Left_Real/wrist_1_link/wrist_2_joint",
+      "wrist_3_joint": "/World/UR5e_Left_Real/wrist_2_link/wrist_3_joint"
+    }
+  },
+
+  "motion_strategy": {
+    "current_stage": "pre_ik_validation",
+    "first_control_goal": "verify_end_effector_and_target_positions",
+    "later_goal": "ik_or_joint_space_demo",
+    "rl_status": "not_started"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "planner": "TaskPlannerV1_priority_rule_based",
+  "input_world_targets": "/nvme-ssd/wangboyu/burn_robot_mvp/outputs/world_targets.json",
+  "num_targets": 3,
+  "target_priority_order": [
+    {
+      "class": "severe",
+      "world_center": [
+        0.21999999999999997,
+        0.0,
+        0.989
+      ],
+      "approach_position": [
+        0.21999999999999997,
+        0.0,
+        1.169
+      ],
+      "usd_prim_path": "/World/Wound_Severe"
+    },
+    {
+      "class": "moderate",
+      "world_center": [
+        0.0,
+        0.0,
+        0.989
+      ],
+      "approach_position": [
+        0.0,
+        0.0,
+        1.169
+      ],
+      "usd_prim_path": "/World/Wound_Moderate"
+    },
+    {
+      "class": "mild",
+      "world_center": [
+        -0.21999999999999997,
+        0.0,
+        0.989
+      ],
+      "approach_position": [
+        -0.21999999999999997,
+        0.0,
+        1.169
+      ],
+      "usd_prim_path": "/World/Wound_Mild"
+    }
+  ],
+  "selected_target": {
+    "class": "severe",
+    "usd_prim_path": "/World/Wound_Severe",
+    "world_center": [
+      0.21999999999999997,
+      0.0,
+      0.989
+    ],
+    "approach_position": [
+      0.21999999999999997,
+      0.0,
+      1.169
+    ],
+    "source_detection": {
+      "bbox_pixel": [
+        817,
+        66,
+        1074,
+        285
+      ],
+      "center_pixel": [
+        945,
+        175
+      ],
+      "area_pixel": 28121,
+      "confidence": 1.0
+    }
+  },
+  "treatment_policy": {
+    "treatment_type": "spray_and_cover",
+    "tool": "spray_nozzle_and_dressing_pad",
+    "duration_sec": 4.0,
+    "descend_offset": 0.06,
+    "description": "Priority treatment for severe burn, spray first and prepare dressing coverage."
+  },
+  "arm_assignment": {
+    "right_arm": {
+      "role": "main_treatment_arm",
+      "action": "spray_and_cover",
+      "tool": "spray_nozzle_and_dressing_pad",
+      "waypoints": [
+        {
+          "name": "approach",
+          "position": [
+            0.21999999999999997,
+            0.0,
+            1.169
+          ],
+          "description": "Move above the target wound with safe height."
+        },
+        {
+          "name": "descend",
+          "position": [
+            0.21999999999999997,
+            0.0,
+            1.049
+          ],
+          "description": "Descend close to the wound surface."
+        },
+        {
+          "name": "treat",
+          "position": [
+            0.21999999999999997,
+            0.0,
+            1.049
+          ],
+          "duration_sec": 4.0,
+          "description": "Priority treatment for severe burn, spray first and prepare dressing coverage."
+        },
+        {
+          "name": "retreat",
+          "position": [
+            0.21999999999999997,
+            0.0,
+            1.229
+          ],
+          "description": "Move upward after treatment."
+        }
+      ]
+    },
+    "left_arm": {
+      "role": "assistant_or_observation_arm",
+      "action": "observe_and_keep_safe_distance",
+      "tool": "camera_or_assistant_tool",
+      "waypoints": [
+        {
+          "name": "observe",
+          "position": [
+            -0.030000000000000027,
+            0.22,
+            1.2690000000000001
+          ],
+          "description": "Assistant arm observes the treatment area from a safe offset."
+        }
+      ]
+    }
+  },
+  "safety_constraints": {
+    "min_height_above_wound": 0.06,
+    "approach_height": 0.18,
+    "avoid_contact_with_bed_rails": true,
+    "avoid_collision_between_arms": true,
+    "speed_mode": "slow_demo_motion"
+  }
+}

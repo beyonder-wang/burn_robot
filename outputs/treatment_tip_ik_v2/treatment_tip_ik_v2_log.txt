@@ -1,0 +1,559 @@
+========== TreatmentTip IK V2 ==========
+[PROJECT_ROOT] /workspace/burn_robot_mvp
+[INPUT_SCENE]  /workspace/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e_ee_v0.usda
+[OUT_DIR]      /workspace/burn_robot_mvp/outputs/treatment_tip_ik_v2
+[OUT_JSON]     /workspace/burn_robot_mvp/outputs/treatment_tip_ik_v2/treatment_tip_ik_v2.json
+[OUT_SCENE]    /workspace/burn_robot_mvp/outputs/burn_robot_scene_treatment_tip_ik_v2.usda
+[OPEN] /workspace/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e_ee_v0.usda
+
+========== Validate paths ==========
+[CHECK] /World/UR5e_Right_Real valid=True
+[CHECK] /World/UR5e_Right_Real/tool0/TreatmentTip valid=True
+[CHECK] /World/UR5e_Right_Real/base_link_inertia/shoulder_pan_joint valid=True
+[CHECK] /World/UR5e_Right_Real/shoulder_link/shoulder_lift_joint valid=True
+[CHECK] /World/UR5e_Right_Real/upper_arm_link/elbow_joint valid=True
+[CHECK] /World/UR5e_Right_Real/forearm_link/wrist_1_joint valid=True
+[CHECK] /World/UR5e_Right_Real/wrist_1_link/wrist_2_joint valid=True
+[CHECK] /World/UR5e_Right_Real/wrist_2_link/wrist_3_joint valid=True
+========== Path validation passed ==========
+[TARGET] loaded from /workspace/burn_robot_mvp/outputs/world_targets.json
+[TARGET] class=severe, key=world_center, value=[0.21999999999999997, 0.0, 1.049]
+[SEED] loaded from /workspace/burn_robot_mvp/outputs/treatment_tip_ik_v1/treatment_tip_ik_v1.json, key=best_pose, q=[1.14, -0.7925, 1.495, -2.055, 0.41, 0.07]
+
+========== Start ==========
+[TARGET_CLASS] severe
+[TARGET_TREAT] [0.22, 0.0, 1.049]
+[TARGET_APPROACH] [0.22, 0.0, 1.129]
+[START_Q] [1.14, -0.7925, 1.495, -2.055, 0.41, 0.07]
+[START_TIP] [0.161407, -0.005881, 1.054706]
+[START_D_APPROACH] 0.094802
+[START_D_TREAT] 0.059164
+
+========== APPROACH search ==========
+[APPROACH] target = [0.22, 0.0, 1.129]
+[APPROACH] start q = [1.14, -0.7925, 1.495, -2.055, 0.41, 0.07]
+[APPROACH] start tip = [0.16141, -0.00588, 1.05471]
+[APPROACH] start dist = 0.094802
+
+[APPROACH] ROUND 1, step=0.16
+[APPROACH] pass 1/2
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-1.00 d=0.14689 score=0.14849
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-0.50 d=0.11014 score=0.11094
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+0.50 d=0.11397 score=0.11477
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+1.00 d=0.15714 score=0.15874
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-1.00 d=0.05342 score=0.05502
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-0.50 d=0.05195 score=0.05275
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+0.50 d=0.14430 score=0.14510
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+1.00 d=0.19950 score=0.20110
+[IMPROVE] APPROACH shoulder_lift_joint: 0.094802 -> 0.051951
+[CAND] APPROACH joint=elbow_joint          factor=-1.00 d=0.08192 score=0.08371
+[CAND] APPROACH joint=elbow_joint          factor=-0.50 d=0.06164 score=0.06277
+[CAND] APPROACH joint=elbow_joint          factor=+0.50 d=0.06381 score=0.06494
+[CAND] APPROACH joint=elbow_joint          factor=+1.00 d=0.08887 score=0.09066
+[CAND] APPROACH joint=wrist_1_joint        factor=-1.00 d=0.03989 score=0.04168
+[CAND] APPROACH joint=wrist_1_joint        factor=-0.50 d=0.04551 score=0.04664
+[CAND] APPROACH joint=wrist_1_joint        factor=+0.50 d=0.05985 score=0.06098
+[CAND] APPROACH joint=wrist_1_joint        factor=+1.00 d=0.06813 score=0.06992
+[IMPROVE] APPROACH wrist_1_joint: 0.051951 -> 0.039892
+[CAND] APPROACH joint=wrist_2_joint        factor=-1.00 d=0.05998 score=0.06238
+[CAND] APPROACH joint=wrist_2_joint        factor=-0.50 d=0.04849 score=0.05045
+[CAND] APPROACH joint=wrist_2_joint        factor=+0.50 d=0.03746 score=0.03942
+[CAND] APPROACH joint=wrist_2_joint        factor=+1.00 d=0.04178 score=0.04418
+[IMPROVE] APPROACH wrist_2_joint: 0.039892 -> 0.037458
+[CAND] APPROACH joint=wrist_3_joint        factor=-1.00 d=0.03753 score=0.04006
+[CAND] APPROACH joint=wrist_3_joint        factor=-0.50 d=0.03750 score=0.03962
+[CAND] APPROACH joint=wrist_3_joint        factor=+0.50 d=0.03750 score=0.03962
+[CAND] APPROACH joint=wrist_3_joint        factor=+1.00 d=0.03750 score=0.04003
+[APPROACH] pass 2/2
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-1.00 d=0.11359 score=0.11612
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-0.50 d=0.06351 score=0.06563
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+0.50 d=0.07528 score=0.07739
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+1.00 d=0.13170 score=0.13423
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-1.00 d=0.12299 score=0.12598
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-0.50 d=0.07440 score=0.07680
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+0.50 d=0.05896 score=0.06075
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+1.00 d=0.11001 score=0.11197
+[CAND] APPROACH joint=elbow_joint          factor=-1.00 d=0.09052 score=0.09305
+[CAND] APPROACH joint=elbow_joint          factor=-0.50 d=0.06447 score=0.06659
+[CAND] APPROACH joint=elbow_joint          factor=+0.50 d=0.03149 score=0.03361
+[CAND] APPROACH joint=elbow_joint          factor=+1.00 d=0.05357 score=0.05610
+[IMPROVE] APPROACH elbow_joint: 0.037458 -> 0.031490
+[CAND] APPROACH joint=wrist_1_joint        factor=-1.00 d=0.02246 score=0.02595
+[CAND] APPROACH joint=wrist_1_joint        factor=-0.50 d=0.02505 score=0.02782
+[CAND] APPROACH joint=wrist_1_joint        factor=+0.50 d=0.04080 score=0.04240
+[CAND] APPROACH joint=wrist_1_joint        factor=+1.00 d=0.05103 score=0.05241
+[IMPROVE] APPROACH wrist_1_joint: 0.031490 -> 0.022459
+[CAND] APPROACH joint=wrist_2_joint        factor=-1.00 d=0.04958 score=0.05307
+[CAND] APPROACH joint=wrist_2_joint        factor=-0.50 d=0.03511 score=0.03850
+[CAND] APPROACH joint=wrist_2_joint        factor=+0.50 d=0.01868 score=0.02244
+[CAND] APPROACH joint=wrist_2_joint        factor=+1.00 d=0.02757 score=0.03173
+[IMPROVE] APPROACH wrist_2_joint: 0.022459 -> 0.018684
+[CAND] APPROACH joint=wrist_3_joint        factor=-1.00 d=0.01893 score=0.02301
+[CAND] APPROACH joint=wrist_3_joint        factor=-0.50 d=0.01884 score=0.02268
+[CAND] APPROACH joint=wrist_3_joint        factor=+0.50 d=0.01884 score=0.02268
+[CAND] APPROACH joint=wrist_3_joint        factor=+1.00 d=0.01884 score=0.02292
+
+[APPROACH] ROUND 2, step=0.08
+[APPROACH] pass 1/2
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-1.00 d=0.04567 score=0.04951
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-0.50 d=0.02111 score=0.02488
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+0.50 d=0.04337 score=0.04715
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+1.00 d=0.07242 score=0.07626
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-1.00 d=0.06891 score=0.07291
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-0.50 d=0.04358 score=0.04744
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+0.50 d=0.01857 score=0.02226
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+1.00 d=0.04322 score=0.04689
+[IMPROVE] APPROACH shoulder_lift_joint: 0.018684 -> 0.018572
+[CAND] APPROACH joint=elbow_joint          factor=-1.00 d=0.02516 score=0.02876
+[CAND] APPROACH joint=elbow_joint          factor=-0.50 d=0.01654 score=0.02016
+[CAND] APPROACH joint=elbow_joint          factor=+0.50 d=0.03107 score=0.03487
+[CAND] APPROACH joint=elbow_joint          factor=+1.00 d=0.04597 score=0.04991
+[IMPROVE] APPROACH elbow_joint: 0.018572 -> 0.016535
+[CAND] APPROACH joint=wrist_1_joint        factor=-1.00 d=0.01515 score=0.01949
+[CAND] APPROACH joint=wrist_1_joint        factor=-0.50 d=0.01487 score=0.01885
+[CAND] APPROACH joint=wrist_1_joint        factor=+0.50 d=0.01960 score=0.02288
+[CAND] APPROACH joint=wrist_1_joint        factor=+1.00 d=0.02410 score=0.02704
+[IMPROVE] APPROACH wrist_1_joint: 0.016535 -> 0.014873
+[CAND] APPROACH joint=wrist_2_joint        factor=-1.00 d=0.02498 score=0.02871
+[CAND] APPROACH joint=wrist_2_joint        factor=-0.50 d=0.01894 score=0.02278
+[CAND] APPROACH joint=wrist_2_joint        factor=+0.50 d=0.01518 score=0.01934
+[CAND] APPROACH joint=wrist_2_joint        factor=+1.00 d=0.01966 score=0.02402
+[CAND] APPROACH joint=wrist_3_joint        factor=-1.00 d=0.01480 score=0.01886
+[CAND] APPROACH joint=wrist_3_joint        factor=-0.50 d=0.01489 score=0.01889
+[CAND] APPROACH joint=wrist_3_joint        factor=+0.50 d=0.01489 score=0.01889
+[CAND] APPROACH joint=wrist_3_joint        factor=+1.00 d=0.01489 score=0.01895
+[APPROACH] pass 2/2
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-1.00 d=0.04843 score=0.05249
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-0.50 d=0.02260 score=0.02660
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+0.50 d=0.03973 score=0.04373
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+1.00 d=0.06911 score=0.07317
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-1.00 d=0.05969 score=0.06383
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-0.50 d=0.03520 score=0.03924
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+0.50 d=0.02684 score=0.03080
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+1.00 d=0.05291 score=0.05689
+[CAND] APPROACH joint=elbow_joint          factor=-1.00 d=0.03883 score=0.04281
+[CAND] APPROACH joint=elbow_joint          factor=-0.50 d=0.02625 score=0.03021
+[CAND] APPROACH joint=elbow_joint          factor=+0.50 d=0.01625 score=0.02029
+[CAND] APPROACH joint=elbow_joint          factor=+1.00 d=0.02870 score=0.03283
+[CAND] APPROACH joint=wrist_1_joint        factor=-1.00 d=0.01811 score=0.02282
+[CAND] APPROACH joint=wrist_1_joint        factor=-0.50 d=0.01575 score=0.02010
+[CAND] APPROACH joint=wrist_1_joint        factor=+0.50 d=0.01631 score=0.01994
+[CAND] APPROACH joint=wrist_1_joint        factor=+1.00 d=0.01969 score=0.02297
+[CAND] APPROACH joint=wrist_2_joint        factor=-1.00 d=0.02489 score=0.02862
+[CAND] APPROACH joint=wrist_2_joint        factor=-0.50 d=0.01896 score=0.02280
+[CAND] APPROACH joint=wrist_2_joint        factor=+0.50 d=0.01518 score=0.01934
+[CAND] APPROACH joint=wrist_2_joint        factor=+1.00 d=0.01964 score=0.02400
+[CAND] APPROACH joint=wrist_3_joint        factor=-1.00 d=0.01478 score=0.01883
+[CAND] APPROACH joint=wrist_3_joint        factor=-0.50 d=0.01489 score=0.01889
+[CAND] APPROACH joint=wrist_3_joint        factor=+0.50 d=0.01489 score=0.01889
+[CAND] APPROACH joint=wrist_3_joint        factor=+1.00 d=0.01489 score=0.01895
+[IMPROVE] APPROACH wrist_3_joint: 0.014873 -> 0.014775
+
+[APPROACH] ROUND 3, step=0.04
+[APPROACH] pass 1/2
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-1.00 d=0.02134 score=0.02542
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-0.50 d=0.01186 score=0.01592
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+0.50 d=0.02653 score=0.03060
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+1.00 d=0.04071 score=0.04479
+[IMPROVE] APPROACH shoulder_pan_joint: 0.014775 -> 0.011855
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-1.00 d=0.03115 score=0.03528
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-0.50 d=0.01990 score=0.02399
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+0.50 d=0.01602 score=0.02007
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+1.00 d=0.02771 score=0.03175
+[CAND] APPROACH joint=elbow_joint          factor=-1.00 d=0.02474 score=0.02879
+[CAND] APPROACH joint=elbow_joint          factor=-0.50 d=0.01831 score=0.02236
+[CAND] APPROACH joint=elbow_joint          factor=+0.50 d=0.00842 score=0.01251
+[CAND] APPROACH joint=elbow_joint          factor=+1.00 d=0.01122 score=0.01534
+[IMPROVE] APPROACH elbow_joint: 0.011855 -> 0.008416
+[CAND] APPROACH joint=wrist_1_joint        factor=-1.00 d=0.00290 score=0.00735
+[CAND] APPROACH joint=wrist_1_joint        factor=-0.50 d=0.00541 score=0.00968
+[CAND] APPROACH joint=wrist_1_joint        factor=+0.50 d=0.01125 score=0.01516
+[CAND] APPROACH joint=wrist_1_joint        factor=+1.00 d=0.01435 score=0.01809
+[IMPROVE] APPROACH wrist_1_joint: 0.008416 -> 0.002900
+[CAND] APPROACH joint=wrist_2_joint        factor=-1.00 d=0.00902 score=0.01333
+[CAND] APPROACH joint=wrist_2_joint        factor=-0.50 d=0.00512 score=0.00950
+[CAND] APPROACH joint=wrist_2_joint        factor=+0.50 d=0.00531 score=0.00983
+[CAND] APPROACH joint=wrist_2_joint        factor=+1.00 d=0.00940 score=0.01400
+[CAND] APPROACH joint=wrist_3_joint        factor=-1.00 d=0.00292 score=0.00746
+[CAND] APPROACH joint=wrist_3_joint        factor=-0.50 d=0.00290 score=0.00738
+[CAND] APPROACH joint=wrist_3_joint        factor=+0.50 d=0.00290 score=0.00731
+[CAND] APPROACH joint=wrist_3_joint        factor=+1.00 d=0.00290 score=0.00729
+[IMPROVE] APPROACH wrist_3_joint: 0.002900 -> 0.002898
+[APPROACH] pass 2/2
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-1.00 d=0.02970 score=0.03413
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-0.50 d=0.01629 score=0.02069
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+0.50 d=0.01309 score=0.01748
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+1.00 d=0.02790 score=0.03229
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-1.00 d=0.02701 score=0.03146
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-0.50 d=0.01432 score=0.01873
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+0.50 d=0.01334 score=0.01771
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+1.00 d=0.02716 score=0.03153
+[CAND] APPROACH joint=elbow_joint          factor=-1.00 d=0.01675 score=0.02111
+[CAND] APPROACH joint=elbow_joint          factor=-0.50 d=0.00998 score=0.01435
+[CAND] APPROACH joint=elbow_joint          factor=+0.50 d=0.00628 score=0.01070
+[CAND] APPROACH joint=elbow_joint          factor=+1.00 d=0.01405 score=0.01851
+[CAND] APPROACH joint=wrist_1_joint        factor=-1.00 d=0.00437 score=0.00913
+[CAND] APPROACH joint=wrist_1_joint        factor=-0.50 d=0.00243 score=0.00700
+[CAND] APPROACH joint=wrist_1_joint        factor=+0.50 d=0.00534 score=0.00955
+[CAND] APPROACH joint=wrist_1_joint        factor=+1.00 d=0.00832 score=0.01235
+[IMPROVE] APPROACH wrist_1_joint: 0.002898 -> 0.002426
+[CAND] APPROACH joint=wrist_2_joint        factor=-1.00 d=0.00690 score=0.01135
+[CAND] APPROACH joint=wrist_2_joint        factor=-0.50 d=0.00293 score=0.00744
+[CAND] APPROACH joint=wrist_2_joint        factor=+0.50 d=0.00627 score=0.01092
+[CAND] APPROACH joint=wrist_2_joint        factor=+1.00 d=0.01068 score=0.01541
+[CAND] APPROACH joint=wrist_3_joint        factor=-1.00 d=0.00256 score=0.00719
+[CAND] APPROACH joint=wrist_3_joint        factor=-0.50 d=0.00240 score=0.00700
+[CAND] APPROACH joint=wrist_3_joint        factor=+0.50 d=0.00240 score=0.00696
+[CAND] APPROACH joint=wrist_3_joint        factor=+1.00 d=0.00240 score=0.00696
+[IMPROVE] APPROACH wrist_3_joint: 0.002426 -> 0.002400
+
+[APPROACH] ROUND 4, step=0.02
+[APPROACH] pass 1/2
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-1.00 d=0.01443 score=0.01900
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-0.50 d=0.00780 score=0.01237
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+0.50 d=0.00740 score=0.01195
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+1.00 d=0.01466 score=0.01921
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-1.00 d=0.01569 score=0.02027
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-0.50 d=0.00929 score=0.01385
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+0.50 d=0.00431 score=0.00886
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+1.00 d=0.01125 score=0.01580
+[CAND] APPROACH joint=elbow_joint          factor=-1.00 d=0.00971 score=0.01425
+[CAND] APPROACH joint=elbow_joint          factor=-0.50 d=0.00633 score=0.01088
+[CAND] APPROACH joint=elbow_joint          factor=+0.50 d=0.00159 score=0.00616
+[CAND] APPROACH joint=elbow_joint          factor=+1.00 d=0.00548 score=0.01006
+[IMPROVE] APPROACH elbow_joint: 0.002400 -> 0.001586
+[CAND] APPROACH joint=wrist_1_joint        factor=-1.00 d=0.00382 score=0.00858
+[CAND] APPROACH joint=wrist_1_joint        factor=-0.50 d=0.00259 score=0.00725
+[CAND] APPROACH joint=wrist_1_joint        factor=+0.50 d=0.00205 score=0.00653
+[CAND] APPROACH joint=wrist_1_joint        factor=+1.00 d=0.00321 score=0.00760
+[CAND] APPROACH joint=wrist_2_joint        factor=-1.00 d=0.00546 score=0.00996
+[CAND] APPROACH joint=wrist_2_joint        factor=-0.50 d=0.00354 score=0.00808
+[CAND] APPROACH joint=wrist_2_joint        factor=+0.50 d=0.00183 score=0.00643
+[CAND] APPROACH joint=wrist_2_joint        factor=+1.00 d=0.00369 score=0.00833
+[CAND] APPROACH joint=wrist_3_joint        factor=-1.00 d=0.00169 score=0.00626
+[CAND] APPROACH joint=wrist_3_joint        factor=-0.50 d=0.00175 score=0.00632
+[CAND] APPROACH joint=wrist_3_joint        factor=+0.50 d=0.00175 score=0.00632
+[CAND] APPROACH joint=wrist_3_joint        factor=+1.00 d=0.00175 score=0.00633
+[APPROACH] pass 2/2
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-1.00 d=0.01376 score=0.01834
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-0.50 d=0.00706 score=0.01164
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+0.50 d=0.00772 score=0.01229
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+1.00 d=0.01499 score=0.01956
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-1.00 d=0.01251 score=0.01710
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-0.50 d=0.00624 score=0.01082
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+0.50 d=0.00747 score=0.01204
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+1.00 d=0.01443 score=0.01898
+[CAND] APPROACH joint=elbow_joint          factor=-1.00 d=0.00565 score=0.01019
+[CAND] APPROACH joint=elbow_joint          factor=-0.50 d=0.00248 score=0.00704
+[CAND] APPROACH joint=elbow_joint          factor=+0.50 d=0.00528 score=0.00987
+[CAND] APPROACH joint=elbow_joint          factor=+1.00 d=0.00937 score=0.01397
+[CAND] APPROACH joint=wrist_1_joint        factor=-1.00 d=0.00385 score=0.00861
+[CAND] APPROACH joint=wrist_1_joint        factor=-0.50 d=0.00259 score=0.00725
+[CAND] APPROACH joint=wrist_1_joint        factor=+0.50 d=0.00206 score=0.00654
+[CAND] APPROACH joint=wrist_1_joint        factor=+1.00 d=0.00322 score=0.00761
+[CAND] APPROACH joint=wrist_2_joint        factor=-1.00 d=0.00549 score=0.00999
+[CAND] APPROACH joint=wrist_2_joint        factor=-0.50 d=0.00353 score=0.00807
+[CAND] APPROACH joint=wrist_2_joint        factor=+0.50 d=0.00185 score=0.00646
+[CAND] APPROACH joint=wrist_2_joint        factor=+1.00 d=0.00369 score=0.00833
+[CAND] APPROACH joint=wrist_3_joint        factor=-1.00 d=0.00170 score=0.00627
+[CAND] APPROACH joint=wrist_3_joint        factor=-0.50 d=0.00175 score=0.00632
+[CAND] APPROACH joint=wrist_3_joint        factor=+0.50 d=0.00175 score=0.00632
+[CAND] APPROACH joint=wrist_3_joint        factor=+1.00 d=0.00175 score=0.00633
+[APPROACH] no more improvement in this pass
+
+[APPROACH] ROUND 5, step=0.01
+[APPROACH] pass 1/2
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-1.00 d=0.00674 score=0.01132
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-0.50 d=0.00354 score=0.00812
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+0.50 d=0.00439 score=0.00896
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+1.00 d=0.00797 score=0.01254
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-1.00 d=0.00596 score=0.01054
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-0.50 d=0.00295 score=0.00753
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+0.50 d=0.00444 score=0.00901
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+1.00 d=0.00782 score=0.01238
+[CAND] APPROACH joint=elbow_joint          factor=-1.00 d=0.00217 score=0.00673
+[CAND] APPROACH joint=elbow_joint          factor=-0.50 d=0.00078 score=0.00535
+[CAND] APPROACH joint=elbow_joint          factor=+0.50 d=0.00355 score=0.00812
+[CAND] APPROACH joint=elbow_joint          factor=+1.00 d=0.00552 score=0.01011
+[IMPROVE] APPROACH elbow_joint: 0.001586 -> 0.000782
+[CAND] APPROACH joint=wrist_1_joint        factor=-1.00 d=0.00222 score=0.00688
+[CAND] APPROACH joint=wrist_1_joint        factor=-0.50 d=0.00154 score=0.00615
+[CAND] APPROACH joint=wrist_1_joint        factor=+0.50 d=0.00023 score=0.00474
+[CAND] APPROACH joint=wrist_1_joint        factor=+1.00 d=0.00083 score=0.00530
+[IMPROVE] APPROACH wrist_1_joint: 0.000782 -> 0.000227
+[CAND] APPROACH joint=wrist_2_joint        factor=-1.00 d=0.00211 score=0.00659
+[CAND] APPROACH joint=wrist_2_joint        factor=-0.50 d=0.00109 score=0.00559
+[CAND] APPROACH joint=wrist_2_joint        factor=+0.50 d=0.00113 score=0.00566
+[CAND] APPROACH joint=wrist_2_joint        factor=+1.00 d=0.00224 score=0.00679
+[CAND] APPROACH joint=wrist_3_joint        factor=-1.00 d=0.00025 score=0.00477
+[CAND] APPROACH joint=wrist_3_joint        factor=-0.50 d=0.00023 score=0.00475
+[CAND] APPROACH joint=wrist_3_joint        factor=+0.50 d=0.00023 score=0.00475
+[CAND] APPROACH joint=wrist_3_joint        factor=+1.00 d=0.00023 score=0.00475
+[APPROACH] pass 2/2
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-1.00 d=0.00712 score=0.01164
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-0.50 d=0.00372 score=0.00824
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+0.50 d=0.00351 score=0.00802
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+1.00 d=0.00724 score=0.01175
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-1.00 d=0.00681 score=0.01134
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-0.50 d=0.00361 score=0.00813
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+0.50 d=0.00315 score=0.00767
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+1.00 d=0.00664 score=0.01115
+[CAND] APPROACH joint=elbow_joint          factor=-1.00 d=0.00390 score=0.00841
+[CAND] APPROACH joint=elbow_joint          factor=-0.50 d=0.00220 score=0.00671
+[CAND] APPROACH joint=elbow_joint          factor=+0.50 d=0.00168 score=0.00620
+[CAND] APPROACH joint=elbow_joint          factor=+1.00 d=0.00368 score=0.00821
+[CAND] APPROACH joint=wrist_1_joint        factor=-1.00 d=0.00146 score=0.00607
+[CAND] APPROACH joint=wrist_1_joint        factor=-0.50 d=0.00078 score=0.00534
+[CAND] APPROACH joint=wrist_1_joint        factor=+0.50 d=0.00081 score=0.00528
+[CAND] APPROACH joint=wrist_1_joint        factor=+1.00 d=0.00158 score=0.00601
+[CAND] APPROACH joint=wrist_2_joint        factor=-1.00 d=0.00212 score=0.00660
+[CAND] APPROACH joint=wrist_2_joint        factor=-0.50 d=0.00109 score=0.00559
+[CAND] APPROACH joint=wrist_2_joint        factor=+0.50 d=0.00113 score=0.00566
+[CAND] APPROACH joint=wrist_2_joint        factor=+1.00 d=0.00224 score=0.00679
+[CAND] APPROACH joint=wrist_3_joint        factor=-1.00 d=0.00025 score=0.00477
+[CAND] APPROACH joint=wrist_3_joint        factor=-0.50 d=0.00023 score=0.00475
+[CAND] APPROACH joint=wrist_3_joint        factor=+0.50 d=0.00023 score=0.00475
+[CAND] APPROACH joint=wrist_3_joint        factor=+1.00 d=0.00023 score=0.00475
+[APPROACH] no more improvement in this pass
+
+[APPROACH] ROUND 6, step=0.005
+[APPROACH] pass 1/2
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-1.00 d=0.00355 score=0.00807
+[CAND] APPROACH joint=shoulder_pan_joint   factor=-0.50 d=0.00187 score=0.00639
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+0.50 d=0.00174 score=0.00626
+[CAND] APPROACH joint=shoulder_pan_joint   factor=+1.00 d=0.00361 score=0.00812
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-1.00 d=0.00344 score=0.00796
+[CAND] APPROACH joint=shoulder_lift_joint  factor=-0.50 d=0.00187 score=0.00639
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+0.50 d=0.00152 score=0.00603
+[CAND] APPROACH joint=shoulder_lift_joint  factor=+1.00 d=0.00325 score=0.00777
+[CAND] APPROACH joint=elbow_joint          factor=-1.00 d=0.00203 score=0.00655
+[CAND] APPROACH joint=elbow_joint          factor=-0.50 d=0.00120 score=0.00571
+[CAND] APPROACH joint=elbow_joint          factor=+0.50 d=0.00075 score=0.00527
+[CAND] APPROACH joint=elbow_joint          factor=+1.00 d=0.00175 score=0.00627
+[CAND] APPROACH joint=wrist_1_joint        factor=-1.00 d=0.00073 score=0.00529
+[CAND] APPROACH joint=wrist_1_joint        factor=-0.50 d=0.00042 score=0.00496
+[CAND] APPROACH joint=wrist_1_joint        factor=+0.50 d=0.00047 score=0.00496
+[CAND] APPROACH joint=wrist_1_joint        factor=+1.00 d=0.00084 score=0.00531
+[CAND] APPROACH joint=wrist_2_joint        factor=-1.00 d=0.00105 score=0.00555
+[CAND] APPROACH joint=wrist_2_joint        factor=-0.50 d=0.00055 score=0.00506
+[CAND] APPROACH joint=wrist_2_joint        factor=+0.50 d=0.00062 score=0.00515
+[CAND] APPROACH joint=wrist_2_joint        factor=+1.00 d=0.00117 score=0.00570
+[CAND] APPROACH joint=wrist_3_joint        factor=-1.00 d=0.00024 score=0.00476
+[CAND] APPROACH joint=wrist_3_joint        factor=-0.50 d=0.00023 score=0.00475
+[CAND] APPROACH joint=wrist_3_joint        factor=+0.50 d=0.00023 score=0.00475
+[CAND] APPROACH joint=wrist_3_joint        factor=+1.00 d=0.00023 score=0.00475
+[APPROACH] no more improvement in this pass
+
+========== APPROACH result ==========
+[APPROACH] best q = [1.12, -0.8325, 1.56, -2.47, 0.57, 0.07]
+[APPROACH] best tip = [0.219832, -2.3e-05, 1.129157]
+[APPROACH] best dist = 0.000231
+[APPROACH] candidates = 265
+
+========== TREAT search ==========
+[TREAT] target = [0.22, 0.0, 1.049]
+[TREAT] start q = [1.12, -0.8325, 1.56, -2.47, 0.57, 0.07]
+[TREAT] start tip = [0.21983, -2e-05, 1.12916]
+[TREAT] start dist = 0.080157
+
+[TREAT] ROUND 1, step=0.16
+[TREAT] pass 1/2
+[CAND] TREAT joint=shoulder_pan_joint   factor=-1.00 d=0.13897 score=0.13993
+[CAND] TREAT joint=shoulder_pan_joint   factor=-0.50 d=0.09991 score=0.10039
+[CAND] TREAT joint=shoulder_pan_joint   factor=+0.50 d=0.09760 score=0.09808
+[CAND] TREAT joint=shoulder_pan_joint   factor=+1.00 d=0.14042 score=0.14138
+[CAND] TREAT joint=shoulder_lift_joint  factor=-1.00 d=0.18421 score=0.18517
+[CAND] TREAT joint=shoulder_lift_joint  factor=-0.50 d=0.13430 score=0.13478
+[CAND] TREAT joint=shoulder_lift_joint  factor=+0.50 d=0.03204 score=0.03252
+[CAND] TREAT joint=shoulder_lift_joint  factor=+1.00 d=0.03333 score=0.03429
+[IMPROVE] TREAT shoulder_lift_joint: 0.080157 -> 0.032036
+[CAND] TREAT joint=elbow_joint          factor=-1.00 d=0.09006 score=0.09113
+[CAND] TREAT joint=elbow_joint          factor=-0.50 d=0.06194 score=0.06262
+[CAND] TREAT joint=elbow_joint          factor=+0.50 d=0.00016 score=0.00083
+[CAND] TREAT joint=elbow_joint          factor=+1.00 d=0.03195 score=0.03302
+[IMPROVE] TREAT elbow_joint: 0.032036 -> 0.000155
+[CAND] TREAT joint=wrist_1_joint        factor=-1.00 d=0.02413 score=0.02531
+[CAND] TREAT joint=wrist_1_joint        factor=-0.50 d=0.01262 score=0.01345
+[CAND] TREAT joint=wrist_1_joint        factor=+0.50 d=0.01210 score=0.01293
+[CAND] TREAT joint=wrist_1_joint        factor=+1.00 d=0.02475 score=0.02593
+[CAND] TREAT joint=wrist_2_joint        factor=-1.00 d=0.03569 score=0.03687
+[CAND] TREAT joint=wrist_2_joint        factor=-0.50 d=0.01902 score=0.01985
+[CAND] TREAT joint=wrist_2_joint        factor=+0.50 d=0.01531 score=0.01614
+[CAND] TREAT joint=wrist_2_joint        factor=+1.00 d=0.03323 score=0.03441
+[CAND] TREAT joint=wrist_3_joint        factor=-1.00 d=0.00092 score=0.00209
+[CAND] TREAT joint=wrist_3_joint        factor=-0.50 d=0.00134 score=0.00217
+[CAND] TREAT joint=wrist_3_joint        factor=+0.50 d=0.00135 score=0.00218
+[CAND] TREAT joint=wrist_3_joint        factor=+1.00 d=0.00135 score=0.00253
+[TREAT] pass 2/2
+[CAND] TREAT joint=shoulder_pan_joint   factor=-1.00 d=0.11309 score=0.11427
+[CAND] TREAT joint=shoulder_pan_joint   factor=-0.50 d=0.06124 score=0.06207
+[CAND] TREAT joint=shoulder_pan_joint   factor=+0.50 d=0.05270 score=0.05353
+[CAND] TREAT joint=shoulder_pan_joint   factor=+1.00 d=0.11425 score=0.11543
+[CAND] TREAT joint=shoulder_lift_joint  factor=-1.00 d=0.10076 score=0.10144
+[CAND] TREAT joint=shoulder_lift_joint  factor=-0.50 d=0.05461 score=0.05509
+[CAND] TREAT joint=shoulder_lift_joint  factor=+0.50 d=0.04876 score=0.04984
+[CAND] TREAT joint=shoulder_lift_joint  factor=+1.00 d=0.10478 score=0.10630
+[CAND] TREAT joint=elbow_joint          factor=-1.00 d=0.05496 score=0.05564
+[CAND] TREAT joint=elbow_joint          factor=-0.50 d=0.03125 score=0.03173
+[CAND] TREAT joint=elbow_joint          factor=+0.50 d=0.02950 score=0.03057
+[CAND] TREAT joint=elbow_joint          factor=+1.00 d=0.06252 score=0.06404
+[CAND] TREAT joint=wrist_1_joint        factor=-1.00 d=0.02349 score=0.02466
+[CAND] TREAT joint=wrist_1_joint        factor=-0.50 d=0.01282 score=0.01365
+[CAND] TREAT joint=wrist_1_joint        factor=+0.50 d=0.01140 score=0.01224
+[CAND] TREAT joint=wrist_1_joint        factor=+1.00 d=0.02436 score=0.02554
+[CAND] TREAT joint=wrist_2_joint        factor=-1.00 d=0.03525 score=0.03643
+[CAND] TREAT joint=wrist_2_joint        factor=-0.50 d=0.01924 score=0.02007
+[CAND] TREAT joint=wrist_2_joint        factor=+0.50 d=0.01530 score=0.01613
+[CAND] TREAT joint=wrist_2_joint        factor=+1.00 d=0.03349 score=0.03466
+[CAND] TREAT joint=wrist_3_joint        factor=-1.00 d=0.00092 score=0.00209
+[CAND] TREAT joint=wrist_3_joint        factor=-0.50 d=0.00133 score=0.00216
+[CAND] TREAT joint=wrist_3_joint        factor=+0.50 d=0.00135 score=0.00218
+[CAND] TREAT joint=wrist_3_joint        factor=+1.00 d=0.00135 score=0.00253
+[TREAT] no more improvement in this pass
+
+[TREAT] ROUND 2, step=0.08
+[TREAT] pass 1/2
+[CAND] TREAT joint=shoulder_pan_joint   factor=-1.00 d=0.05545 score=0.05629
+[CAND] TREAT joint=shoulder_pan_joint   factor=-0.50 d=0.02997 score=0.03069
+[CAND] TREAT joint=shoulder_pan_joint   factor=+0.50 d=0.02660 score=0.02732
+[CAND] TREAT joint=shoulder_pan_joint   factor=+1.00 d=0.05738 score=0.05821
+[CAND] TREAT joint=shoulder_lift_joint  factor=-1.00 d=0.04989 score=0.05037
+[CAND] TREAT joint=shoulder_lift_joint  factor=-0.50 d=0.02636 score=0.02689
+[CAND] TREAT joint=shoulder_lift_joint  factor=+0.50 d=0.02565 score=0.02652
+[CAND] TREAT joint=shoulder_lift_joint  factor=+1.00 d=0.05298 score=0.05405
+[CAND] TREAT joint=elbow_joint          factor=-1.00 d=0.02687 score=0.02735
+[CAND] TREAT joint=elbow_joint          factor=-0.50 d=0.01479 score=0.01532
+[CAND] TREAT joint=elbow_joint          factor=+0.50 d=0.01567 score=0.01653
+[CAND] TREAT joint=elbow_joint          factor=+1.00 d=0.03207 score=0.03315
+[CAND] TREAT joint=wrist_1_joint        factor=-1.00 d=0.01196 score=0.01279
+[CAND] TREAT joint=wrist_1_joint        factor=-0.50 d=0.00638 score=0.00710
+[CAND] TREAT joint=wrist_1_joint        factor=+0.50 d=0.00599 score=0.00671
+[CAND] TREAT joint=wrist_1_joint        factor=+1.00 d=0.01249 score=0.01332
+[CAND] TREAT joint=wrist_2_joint        factor=-1.00 d=0.01815 score=0.01898
+[CAND] TREAT joint=wrist_2_joint        factor=-0.50 d=0.01007 score=0.01079
+[CAND] TREAT joint=wrist_2_joint        factor=+0.50 d=0.00744 score=0.00816
+[CAND] TREAT joint=wrist_2_joint        factor=+1.00 d=0.01641 score=0.01724
+[CAND] TREAT joint=wrist_3_joint        factor=-1.00 d=0.00109 score=0.00192
+[CAND] TREAT joint=wrist_3_joint        factor=-0.50 d=0.00134 score=0.00206
+[CAND] TREAT joint=wrist_3_joint        factor=+0.50 d=0.00135 score=0.00207
+[CAND] TREAT joint=wrist_3_joint        factor=+1.00 d=0.00135 score=0.00219
+[TREAT] no more improvement in this pass
+
+[TREAT] ROUND 3, step=0.04
+[TREAT] pass 1/2
+[CAND] TREAT joint=shoulder_pan_joint   factor=-1.00 d=0.02774 score=0.02846
+[CAND] TREAT joint=shoulder_pan_joint   factor=-0.50 d=0.01462 score=0.01531
+[CAND] TREAT joint=shoulder_pan_joint   factor=+0.50 d=0.01425 score=0.01494
+[CAND] TREAT joint=shoulder_pan_joint   factor=+1.00 d=0.02920 score=0.02992
+[CAND] TREAT joint=shoulder_lift_joint  factor=-1.00 d=0.02488 score=0.02542
+[CAND] TREAT joint=shoulder_lift_joint  factor=-0.50 d=0.01271 score=0.01331
+[CAND] TREAT joint=shoulder_lift_joint  factor=+0.50 d=0.01350 score=0.01427
+[CAND] TREAT joint=shoulder_lift_joint  factor=+1.00 d=0.02702 score=0.02788
+[CAND] TREAT joint=elbow_joint          factor=-1.00 d=0.01319 score=0.01373
+[CAND] TREAT joint=elbow_joint          factor=-0.50 d=0.00674 score=0.00734
+[CAND] TREAT joint=elbow_joint          factor=+0.50 d=0.00869 score=0.00946
+[CAND] TREAT joint=elbow_joint          factor=+1.00 d=0.01676 score=0.01763
+[CAND] TREAT joint=wrist_1_joint        factor=-1.00 d=0.00606 score=0.00678
+[CAND] TREAT joint=wrist_1_joint        factor=-0.50 d=0.00334 score=0.00403
+[CAND] TREAT joint=wrist_1_joint        factor=+0.50 d=0.00332 score=0.00401
+[CAND] TREAT joint=wrist_1_joint        factor=+1.00 d=0.00642 score=0.00714
+[CAND] TREAT joint=wrist_2_joint        factor=-1.00 d=0.00967 score=0.01039
+[CAND] TREAT joint=wrist_2_joint        factor=-0.50 d=0.00563 score=0.00632
+[CAND] TREAT joint=wrist_2_joint        factor=+0.50 d=0.00325 score=0.00394
+[CAND] TREAT joint=wrist_2_joint        factor=+1.00 d=0.00775 score=0.00847
+[CAND] TREAT joint=wrist_3_joint        factor=-1.00 d=0.00121 score=0.00193
+[CAND] TREAT joint=wrist_3_joint        factor=-0.50 d=0.00135 score=0.00204
+[CAND] TREAT joint=wrist_3_joint        factor=+0.50 d=0.00135 score=0.00204
+[CAND] TREAT joint=wrist_3_joint        factor=+1.00 d=0.00135 score=0.00207
+[TREAT] no more improvement in this pass
+
+[TREAT] ROUND 4, step=0.02
+[TREAT] pass 1/2
+[CAND] TREAT joint=shoulder_pan_joint   factor=-1.00 d=0.01363 score=0.01431
+[CAND] TREAT joint=shoulder_pan_joint   factor=-0.50 d=0.00726 score=0.00794
+[CAND] TREAT joint=shoulder_pan_joint   factor=+0.50 d=0.00706 score=0.00774
+[CAND] TREAT joint=shoulder_pan_joint   factor=+1.00 d=0.01470 score=0.01539
+[CAND] TREAT joint=shoulder_lift_joint  factor=-1.00 d=0.01197 score=0.01257
+[CAND] TREAT joint=shoulder_lift_joint  factor=-0.50 d=0.00602 score=0.00666
+[CAND] TREAT joint=shoulder_lift_joint  factor=+0.50 d=0.00704 score=0.00776
+[CAND] TREAT joint=shoulder_lift_joint  factor=+1.00 d=0.01402 score=0.01479
+[CAND] TREAT joint=elbow_joint          factor=-1.00 d=0.00572 score=0.00632
+[CAND] TREAT joint=elbow_joint          factor=-0.50 d=0.00273 score=0.00337
+[CAND] TREAT joint=elbow_joint          factor=+0.50 d=0.00487 score=0.00559
+[CAND] TREAT joint=elbow_joint          factor=+1.00 d=0.00900 score=0.00977
+[CAND] TREAT joint=wrist_1_joint        factor=-1.00 d=0.00322 score=0.00391
+[CAND] TREAT joint=wrist_1_joint        factor=-0.50 d=0.00200 score=0.00268
+[CAND] TREAT joint=wrist_1_joint        factor=+0.50 d=0.00206 score=0.00274
+[CAND] TREAT joint=wrist_1_joint        factor=+1.00 d=0.00347 score=0.00416
+[CAND] TREAT joint=wrist_2_joint        factor=-1.00 d=0.00533 score=0.00602
+[CAND] TREAT joint=wrist_2_joint        factor=-0.50 d=0.00343 score=0.00411
+[CAND] TREAT joint=wrist_2_joint        factor=+0.50 d=0.00136 score=0.00204
+[CAND] TREAT joint=wrist_2_joint        factor=+1.00 d=0.00340 score=0.00409
+[CAND] TREAT joint=wrist_3_joint        factor=-1.00 d=0.00120 score=0.00189
+[CAND] TREAT joint=wrist_3_joint        factor=-0.50 d=0.00135 score=0.00203
+[CAND] TREAT joint=wrist_3_joint        factor=+0.50 d=0.00135 score=0.00203
+[CAND] TREAT joint=wrist_3_joint        factor=+1.00 d=0.00135 score=0.00204
+[TREAT] no more improvement in this pass
+
+[TREAT] ROUND 5, step=0.01
+[TREAT] pass 1/2
+[CAND] TREAT joint=shoulder_pan_joint   factor=-1.00 d=0.00675 score=0.00744
+[CAND] TREAT joint=shoulder_pan_joint   factor=-0.50 d=0.00363 score=0.00431
+[CAND] TREAT joint=shoulder_pan_joint   factor=+0.50 d=0.00389 score=0.00457
+[CAND] TREAT joint=shoulder_pan_joint   factor=+1.00 d=0.00760 score=0.00828
+[CAND] TREAT joint=shoulder_lift_joint  factor=-1.00 d=0.00549 score=0.00613
+[CAND] TREAT joint=shoulder_lift_joint  factor=-0.50 d=0.00261 score=0.00327
+[CAND] TREAT joint=shoulder_lift_joint  factor=+0.50 d=0.00414 score=0.00484
+[CAND] TREAT joint=shoulder_lift_joint  factor=+1.00 d=0.00760 score=0.00832
+[CAND] TREAT joint=elbow_joint          factor=-1.00 d=0.00212 score=0.00276
+[CAND] TREAT joint=elbow_joint          factor=-0.50 d=0.00069 score=0.00135
+[CAND] TREAT joint=elbow_joint          factor=+0.50 d=0.00314 score=0.00384
+[CAND] TREAT joint=elbow_joint          factor=+1.00 d=0.00519 score=0.00591
+[CAND] TREAT joint=wrist_1_joint        factor=-1.00 d=0.00198 score=0.00266
+[CAND] TREAT joint=wrist_1_joint        factor=-0.50 d=0.00150 score=0.00218
+[CAND] TREAT joint=wrist_1_joint        factor=+0.50 d=0.00160 score=0.00228
+[CAND] TREAT joint=wrist_1_joint        factor=+1.00 d=0.00215 score=0.00283
+[CAND] TREAT joint=wrist_2_joint        factor=-1.00 d=0.00327 score=0.00396
+[CAND] TREAT joint=wrist_2_joint        factor=-0.50 d=0.00233 score=0.00301
+[CAND] TREAT joint=wrist_2_joint        factor=+0.50 d=0.00091 score=0.00159
+[CAND] TREAT joint=wrist_2_joint        factor=+1.00 d=0.00149 score=0.00217
+[CAND] TREAT joint=wrist_3_joint        factor=-1.00 d=0.00132 score=0.00200
+[CAND] TREAT joint=wrist_3_joint        factor=-0.50 d=0.00135 score=0.00203
+[CAND] TREAT joint=wrist_3_joint        factor=+0.50 d=0.00135 score=0.00203
+[CAND] TREAT joint=wrist_3_joint        factor=+1.00 d=0.00135 score=0.00204
+[TREAT] no more improvement in this pass
+
+[TREAT] ROUND 6, step=0.005
+[TREAT] pass 1/2
+[CAND] TREAT joint=shoulder_pan_joint   factor=-1.00 d=0.00339 score=0.00407
+[CAND] TREAT joint=shoulder_pan_joint   factor=-0.50 d=0.00197 score=0.00265
+[CAND] TREAT joint=shoulder_pan_joint   factor=+0.50 d=0.00238 score=0.00306
+[CAND] TREAT joint=shoulder_pan_joint   factor=+1.00 d=0.00415 score=0.00483
+[CAND] TREAT joint=shoulder_lift_joint  factor=-1.00 d=0.00239 score=0.00305
+[CAND] TREAT joint=shoulder_lift_joint  factor=-0.50 d=0.00116 score=0.00183
+[CAND] TREAT joint=shoulder_lift_joint  factor=+0.50 d=0.00266 score=0.00335
+[CAND] TREAT joint=shoulder_lift_joint  factor=+1.00 d=0.00435 score=0.00505
+[CAND] TREAT joint=elbow_joint          factor=-1.00 d=0.00040 score=0.00105
+[CAND] TREAT joint=elbow_joint          factor=-0.50 d=0.00036 score=0.00103
+[CAND] TREAT joint=elbow_joint          factor=+0.50 d=0.00225 score=0.00294
+[CAND] TREAT joint=elbow_joint          factor=+1.00 d=0.00326 score=0.00396
+[CAND] TREAT joint=wrist_1_joint        factor=-1.00 d=0.00154 score=0.00222
+[CAND] TREAT joint=wrist_1_joint        factor=-0.50 d=0.00137 score=0.00205
+[CAND] TREAT joint=wrist_1_joint        factor=+0.50 d=0.00144 score=0.00212
+[CAND] TREAT joint=wrist_1_joint        factor=+1.00 d=0.00163 score=0.00231
+[CAND] TREAT joint=wrist_2_joint        factor=-1.00 d=0.00225 score=0.00293
+[CAND] TREAT joint=wrist_2_joint        factor=-0.50 d=0.00182 score=0.00250
+[CAND] TREAT joint=wrist_2_joint        factor=+0.50 d=0.00105 score=0.00173
+[CAND] TREAT joint=wrist_2_joint        factor=+1.00 d=0.00092 score=0.00159
+[CAND] TREAT joint=wrist_3_joint        factor=-1.00 d=0.00131 score=0.00199
+[CAND] TREAT joint=wrist_3_joint        factor=-0.50 d=0.00135 score=0.00203
+[CAND] TREAT joint=wrist_3_joint        factor=+0.50 d=0.00135 score=0.00203
+[CAND] TREAT joint=wrist_3_joint        factor=+1.00 d=0.00135 score=0.00203
+[TREAT] no more improvement in this pass
+
+========== TREAT result ==========
+[TREAT] best q = [1.12, -0.7525, 1.64, -2.47, 0.57, 0.07]
+[TREAT] best tip = [0.220615, -0.000402, 1.047863]
+[TREAT] best dist = 0.001354
+[TREAT] candidates = 169
+[SAVE] /workspace/burn_robot_mvp/outputs/burn_robot_scene_treatment_tip_ik_v2.usda

@@ -1,0 +1,70 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+conda-env/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+
+# VS Code local settings
+.vscode/settings.json
+.vscode/.ropeproject/
+
+# Large generated image sequences
+outputs/**/rgb_*.png
+outputs/**/frame_*.png
+
+# Keep selected presentation outputs
+!outputs/
+!outputs/scene_check/
+!outputs/ee_v0_check_fixed/
+!outputs/vision_arm_check_v1/
+!outputs/treatment_tip_ik_v2/
+!outputs/trajectory_animation_v1/
+
+# Keep metadata / json summaries
+!outputs/**/*.json
+!outputs/**/metadata.txt
+
+# Keep final presentation media
+!outputs/**/*.gif
+!outputs/**/*.mp4
+
+# Isaac / Omniverse cache
+.cache/
+.omniverse/
+kit/cache/
+ov/
+*.usd_tmp
+*.usd.bak
+
+# Large archive files
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# Model / checkpoint files
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+
+# Dataset folders
+datasets/
+data/
+raw_data/

@@ -1,0 +1,72 @@
+{
+  "scene_path": "/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e.usda",
+  "right_root": "/World/UR5e_Right_Real",
+  "left_root": "/World/UR5e_Left_Real",
+  "right_dof_names": [
+    "shoulder_pan_joint",
+    "shoulder_lift_joint",
+    "elbow_joint",
+    "wrist_1_joint",
+    "wrist_2_joint",
+    "wrist_3_joint"
+  ],
+  "left_dof_names": [
+    "shoulder_pan_joint",
+    "shoulder_lift_joint",
+    "elbow_joint",
+    "wrist_1_joint",
+    "wrist_2_joint",
+    "wrist_3_joint"
+  ],
+  "right_initial": [
+    1.9157040398454228e-08,
+    1.0505733371246606e-05,
+    2.6802752017829334e-07,
+    9.450785114495375e-07,
+    4.6524785801693724e-08,
+    -1.3320500258373613e-10
+  ],
+  "left_initial": [
+    1.915745073688413e-08,
+    1.0505644240765832e-05,
+    2.684387823137513e-07,
+    9.451065352550359e-07,
+    4.65211869027371e-08,
+    -1.1777730180018153e-10
+  ],
+  "right_target_pose": [
+    0.35,
+    -0.85,
+    1.15,
+    -1.25,
+    0.55,
+    0.2
+  ],
+  "left_target_pose": [
+    -0.35,
+    -0.85,
+    1.15,
+    -1.25,
+    -0.55,
+    -0.2
+  ],
+  "right_final": [
+    0.34999993443489075,
+    -0.8500002026557922,
+    1.1499994993209839,
+    -1.250000238418579,
+    0.5499999523162842,
+    0.20000000298023224
+  ],
+  "left_final": [
+    -0.3500000834465027,
+    -0.8500001430511475,
+    1.1500000953674316,
+    -1.2500001192092896,
+    -0.5500001311302185,
+    -0.20000000298023224
+  ],
+  "right_movement_norm": 2.0180482864379883,
+  "left_movement_norm": 2.0180487632751465,
+  "status": "success_joint_preset_applied"
+}

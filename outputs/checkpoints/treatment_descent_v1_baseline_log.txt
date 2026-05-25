@@ -1,0 +1,509 @@
+[Info] [carb] Logging to file: /isaac-sim/kit/logs/Kit/Isaac-Sim/4.0/kit_20260522_081814.log
+2026-05-22 08:18:14 [0ms] [Warning] [omni.kit.app.plugin] No crash reporter present, dumps uploading isn't available.
+[2.172s] [ext: omni.kit.async_engine-0.0.0] startup
+[6.226s] [ext: omni.stats-0.0.0] startup
+[6.400s] [ext: omni.client-1.1.0] startup
+[6.776s] [ext: omni.datastore-0.0.0] startup
+[6.777s] [ext: omni.blobkey-1.1.0] startup
+[6.777s] [ext: omni.ujitso.default-1.0.0] startup
+[6.872s] [ext: omni.hsscclient-0.0.0] startup
+[7.027s] [ext: omni.rtx.shadercache.vulkan-1.0.0] startup
+[7.213s] [ext: omni.assets.plugins-0.0.0] startup
+[7.330s] [ext: omni.gpu_foundation-0.0.0] startup
+[8.280s] [ext: carb.windowing.plugins-1.0.0] startup
+2026-05-22 08:18:22 [7,767ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:18:22 [7,767ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+[8.350s] [ext: omni.kit.renderer.init-0.0.0] startup
+2026-05-22 08:18:22 [7,931ms] [Warning] [omni.platforminfo.plugin] failed to open the default display.  Can't verify X Server version.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 550.144.03    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA RTX A6000                 | Yes: 0 |     | 49386   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2230      | 1435de0e.. |
+|     |                                  |        |     |            | 1a        |            |
+|=============================================================================================|
+| OS: 22.04.3 LTS (Jammy Jellyfish) ubuntu, Version: 22.04.3, Kernel: 6.8.0-106-generic
+| Processor: Intel(R) Xeon(R) Gold 6240 CPU @ 2.60GHz | Cores: 36 | Logical: 72
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 515614 | Free Memory: 330326
+| Total Page/Swap (MB): 1951 | Free Page/Swap: 0
+|---------------------------------------------------------------------------------------------|
+2026-05-22 08:18:25 [10,774ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+[12.359s] [ext: omni.kit.pipapi-0.0.0] startup
+[12.456s] [ext: omni.kit.pip_archive-0.0.0] startup
+[12.518s] [ext: omni.pip.compute-1.3.1] startup
+[12.585s] [ext: omni.pip.cloud-1.1.3] startup
+[12.689s] [ext: omni.isaac.core_archive-2.3.0] startup
+[12.762s] [ext: omni.isaac.ml_archive-2.0.1] startup
+[12.830s] [ext: omni.mtlx-0.1.0] startup
+[12.881s] [ext: omni.usd.config-1.0.3] startup
+[12.946s] [ext: omni.gpucompute.plugins-0.0.0] startup
+[12.976s] [ext: omni.usd.libs-1.0.0] startup
+[13.583s] [ext: omni.kit.telemetry-0.5.0] startup
+[13.822s] [ext: omni.kit.loop-isaac-1.2.0] startup
+[13.909s] [ext: omni.kit.test-0.0.0] startup
+[15.072s] [ext: omni.appwindow-1.1.8] startup
+2026-05-22 08:18:29 [14,498ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:18:29 [14,498ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+[15.156s] [ext: omni.kit.renderer.core-1.0.1] startup
+2026-05-22 08:18:29 [14,630ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:18:29 [14,630ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:18:29 [14,758ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:18:29 [14,758ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+[15.437s] [ext: omni.kit.renderer.capture-0.0.0] startup
+[15.597s] [ext: omni.kit.renderer.imgui-1.0.1] startup
+2026-05-22 08:18:30 [15,105ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:18:30 [15,105ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:18:30 [15,114ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:18:30 [15,114ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:18:30 [15,117ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:18:30 [15,117ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+[16.091s] [ext: omni.ui-2.23.11] startup
+[16.231s] [ext: omni.kit.mainwindow-1.0.3] startup
+[16.323s] [ext: carb.audio-0.1.0] startup
+[16.353s] [ext: omni.uiaudio-1.0.0] startup
+[16.453s] [ext: omni.kit.uiapp-0.0.0] startup
+[16.453s] [ext: omni.usd.schema.forcefield-106.0.16] startup
+[17.607s] [ext: omni.usd.schema.scene.visualization-2.0.2] startup
+[17.939s] [ext: omni.usd.schema.audio-0.0.0] startup
+[18.113s] [ext: omni.usd.schema.semantics-0.0.0] startup
+[18.261s] [ext: omni.usd.schema.anim-0.0.0] startup
+[18.526s] [ext: omni.usd.schema.omnigraph-1.0.0] startup
+[18.744s] [ext: omni.usd.schema.physx-106.0.16] startup
+[18.992s] [ext: omni.anim.navigation.schema-106.0.2] startup
+[19.156s] [ext: omni.usd.schema.omniscripting-1.0.0] startup
+[19.324s] [ext: omni.anim.graph.schema-106.0.2] startup
+[19.501s] [ext: omni.usd.schema.geospatial-0.0.0] startup
+[19.636s] [ext: omni.usd.schema.isaac-2.0.2] startup
+[19.940s] [ext: omni.kit.window.popup_dialog-2.0.24] startup
+[20.072s] [ext: omni.graph.exec-0.9.3] startup
+[20.075s] [ext: omni.kit.widget.nucleus_connector-1.1.5] startup
+[20.183s] [ext: omni.kit.usd_undo-0.1.8] startup
+[20.263s] [ext: omni.kit.exec.core-0.13.0] startup
+[20.410s] [ext: omni.usd_resolver-1.0.0] startup
+[20.550s] [ext: omni.resourcemonitor-105.0.1] startup
+[20.654s] [ext: omni.kit.actions.core-1.0.0] startup
+[20.774s] [ext: omni.activity.core-1.0.1] startup
+[20.907s] [ext: omni.usd.core-1.2.11] startup
+[20.925s] [ext: omni.timeline-1.0.10] startup
+[21.004s] [ext: omni.kit.commands-1.4.9] startup
+[21.125s] [ext: usdrt.scenegraph-7.4.8] startup
+[21.997s] [ext: omni.kit.audiodeviceenum-1.0.1] startup
+[22.086s] [ext: omni.hydra.usdrt_delegate-7.4.7] startup
+[22.252s] [ext: omni.hydra.scene_delegate-0.3.3] startup
+[22.268s] [ext: omni.usd-1.10.39] startup
+[22.712s] [ext: omni.kit.widget.nucleus_info-1.0.2] startup
+[22.799s] [ext: omni.kit.notification_manager-1.0.8] startup
+[22.943s] [ext: omni.kit.clipboard-1.0.3] startup
+[23.023s] [ext: omni.kit.widget.path_field-2.0.9] startup
+[23.123s] [ext: omni.kit.helper.file_utils-0.1.7] startup
+[23.224s] [ext: omni.kit.search_core-1.0.5] startup
+[23.326s] [ext: omni.kit.widget.context_menu-1.2.1] startup
+[23.610s] [ext: omni.kit.widget.browser_bar-2.0.9] startup
+[23.702s] [ext: omni.kit.widget.filebrowser-2.3.47] startup
+[23.886s] [ext: omni.kit.collaboration.telemetry-1.0.0] startup
+[23.993s] [ext: omni.kit.widget.options_menu-1.1.4] startup
+[24.103s] [ext: omni.kit.widget.search_delegate-1.0.4] startup
+[24.190s] [ext: omni.ui.scene-1.9.3] startup
+[24.251s] [ext: omni.kit.widget.options_button-1.0.2] startup
+[24.337s] [ext: omni.iray.libs-0.0.0] startup
+[24.448s] [ext: omni.ujitso.processor.texture-1.0.0] startup
+[24.472s] [ext: omni.kit.window.filepicker-2.10.32] startup
+[24.788s] [ext: omni.kit.collaboration.channel_manager-1.0.11] startup
+[24.879s] [ext: omni.mdl.neuraylib-0.2.4] startup
+[24.995s] [ext: omni.ujitso.client-0.0.0] startup
+[25.006s] [ext: omni.mdl-52.0.1] startup
+[25.386s] [ext: omni.kit.window.file_importer-1.1.11] startup
+[25.489s] [ext: omni.kit.usd.layers-2.1.30] startup
+[25.677s] [ext: omni.volume-0.5.0] startup
+[25.798s] [ext: omni.kit.menu.utils-1.5.23] startup
+[26.146s] [ext: omni.kit.context_menu-1.8.0] startup
+[26.257s] [ext: omni.hydra.rtx-0.2.0] startup
+[26.616s] [ext: omni.kit.material.library-1.4.0] startup
+[26.773s] [ext: omni.hydra.engine.stats-1.0.1] startup
+[26.885s] [ext: omni.kit.widget.searchable_combobox-1.0.5] startup
+[27.181s] [ext: omni.kit.viewport.registry-104.0.6] startup
+[27.301s] [ext: omni.kit.raycast.query-1.0.5] startup
+[27.474s] [ext: omni.kit.primitive.mesh-1.0.16] startup
+[27.616s] [ext: omni.kit.widget.settings-1.1.0] startup
+[27.720s] [ext: omni.kit.widget.prompt-1.0.7] startup
+[27.809s] [ext: omni.kit.collaboration.presence_layer-1.0.8] startup
+[27.925s] [ext: omni.kit.hotkeys.core-1.3.3] startup
+[27.928s] [ext: omni.kit.window.preferences-1.5.1] startup
+[28.129s] [ext: omni.kit.widget.live_session_management.ui-1.0.1] startup
+[28.261s] [ext: omni.kit.window.drop_support-1.0.1] startup
+[28.342s] [ext: omni.kit.hydra_texture-1.2.6] startup
+[28.471s] [ext: omni.kit.window.file_exporter-1.0.29] startup
+[28.597s] [ext: omni.kit.widget.filter-1.1.3] startup
+[28.682s] [ext: omni.kit.widget.viewport-106.0.2] startup
+[28.838s] [ext: omni.kit.widget.stage-2.10.26] startup
+[29.629s] [ext: omni.kit.widget.live_session_management-1.2.18] startup
+[29.745s] [ext: omni.kit.viewport.window-106.0.8] startup
+[30.024s] [ext: omni.kit.stage_template.core-1.1.20] startup
+[30.116s] [ext: omni.graph.tools-1.77.0] startup
+[30.553s] [ext: omni.kit.window.cursor-1.1.2] startup
+[30.637s] [ext: omni.kit.viewport.utility-1.0.17] startup
+[30.735s] [ext: omni.kit.stage_templates-1.2.2] startup
+[30.826s] [ext: omni.kit.window.content_browser_registry-0.0.4] startup
+[30.914s] [ext: omni.kit.viewport.menubar.core-107.0.0] startup
+[31.200s] [ext: omni.kit.viewport.actions-105.2.8] startup
+[31.298s] [ext: omni.kit.window.file-1.3.52] startup
+[31.406s] [ext: omni.kit.widget.highlight_label-1.0.1] startup
+[31.497s] [ext: omni.inspect-1.0.1] startup
+[31.585s] [ext: omni.kit.window.content_browser-2.9.13] startup
+[31.718s] [ext: omni.kit.viewport.menubar.display-106.0.0] startup
+[31.863s] [ext: omni.kit.widget.graph-1.12.6] startup
+[32.000s] [ext: omni.usdphysics-106.0.16] startup
+[32.019s] [ext: omni.debugdraw-0.1.3] startup
+[32.116s] [ext: omni.kit.widget.searchfield-1.1.5] startup
+[32.209s] [ext: omni.kit.window.extensions-1.4.7] startup
+[32.338s] [ext: omni.usdphysics.ui-106.0.16] startup
+[32.492s] [ext: omni.kit.window.property-1.11.1] startup
+[32.617s] [ext: omni.graph.core-2.170.0] startup
+[32.636s] [ext: omni.kit.widget.text_editor-1.0.2] startup
+[32.784s] [ext: omni.kit.property.usd-3.21.26] startup
+[33.024s] [ext: omni.graph-1.135.0] startup
+[33.635s] [ext: omni.kvdb-106.0.16] startup
+[33.734s] [ext: omni.graph.ui-1.67.1] startup
+[34.099s] [ext: omni.graph.action_core-1.1.4] startup
+[34.267s] [ext: omni.localcache-106.0.16] startup
+[34.368s] [ext: omni.graph.action_nodes-1.21.3] startup
+[34.519s] [ext: omni.physx.foundation-106.0.16] startup
+[34.529s] [ext: omni.convexdecomposition-106.0.16] startup
+[35.003s] [ext: omni.graph.action-1.101.1] startup
+[35.522s] [ext: omni.physx.cooking-106.0.16] startup
+[36.001s] [ext: omni.kit.widget.toolbar-1.6.2] startup
+[36.659s] [ext: omni.kit.manipulator.transform-104.7.5] startup
+[37.104s] [ext: omni.physx-106.0.16] startup
+[37.624s] [ext: omni.kit.manipulator.tool.snap-1.4.5] startup
+[38.228s] [ext: omni.physx.stageupdate-106.0.16] startup
+[38.604s] [ext: omni.physx.commands-106.0.16] startup
+[38.901s] [ext: omni.ui_query-1.1.2] startup
+[39.141s] [ext: omni.graph.image.core-0.3.2] startup
+[39.175s] [ext: omni.physx.ui-106.0.16] startup
+[39.929s] [ext: omni.kit.ui_test-1.2.18] startup
+[40.203s] [ext: omni.graph.image.nodes-1.0.2] startup
+[40.253s] [ext: omni.physx.demos-106.0.16] startup
+[40.642s] [ext: omni.graph.ui_nodes-1.24.1] startup
+[40.768s] [ext: omni.graph.nodes-1.141.2] startup
+[40.987s] [ext: omni.physx.cct-106.0.16] startup
+[41.432s] [ext: omni.graph.bundle.action-2.0.4] startup
+[41.454s] [ext: omni.command.usd-1.0.3] startup
+[41.665s] [ext: omni.kit.numpy.common-0.1.2] startup
+[41.845s] [ext: omni.kit.property.material-1.9.3] startup
+[42.225s] [ext: omni.physx.graph-106.0.16] startup
+[42.972s] [ext: omni.kit.manipulator.selector-1.1.1] startup
+[43.214s] [ext: omni.isaac.dynamic_control-1.3.7] startup
+[44.233s] [ext: omni.kit.property.physx-106.0.16] startup
+[46.439s] [ext: omni.isaac.version-1.1.0] startup
+[46.461s] [ext: omni.kit.manipulator.viewport-107.0.0] startup
+[46.609s] [ext: omni.kit.viewport.manipulator.transform-106.0.0] startup
+[46.869s] [ext: omni.physics.tensors-106.0.16] startup
+[47.064s] [ext: omni.physx.vehicle-106.0.16] startup
+[47.449s] [ext: omni.isaac.nucleus-0.1.2] startup
+[47.455s] [ext: omni.fabric.commands-1.1.4] startup
+[47.581s] [ext: omni.kit.manipulator.prim.core-106.0.2] startup
+[47.754s] [ext: omni.physx.tensors-106.0.16] startup
+[47.776s] [ext: omni.warp.core-1.1.0] startup
+[48.540s] [ext: omni.kit.graph.delegate.default-1.2.2] startup
+[48.660s] [ext: omni.graph.visualization.nodes-2.1.1] startup
+[48.797s] [ext: omni.kit.manipulator.prim.fabric-106.0.1] startup
+[49.028s] [ext: omni.kit.manipulator.prim.usd-106.0.1] startup
+[49.164s] [ext: omni.isaac.core-3.12.0] startup
+[59.114s] [ext: omni.kit.graph.editor.core-1.5.3] startup
+[59.276s] [ext: omni.kit.graph.usd.commands-1.3.1] startup
+[59.390s] [ext: omni.kit.widget.material_preview-1.0.16] startup
+[59.487s] [ext: omni.kit.manipulator.prim-106.0.0] startup
+[59.489s] [ext: omni.kit.manipulator.selection-104.0.9] startup
+[59.591s] [ext: omni.kit.window.toolbar-1.6.1] startup
+[59.693s] [ext: omni.kit.widget.layers-1.7.9] startup
+[59.895s] [ext: omni.kit.window.material_graph-1.8.15] startup
+[60.526s] [ext: omni.graph.scriptnode-1.18.2] startup
+[60.628s] [ext: omni.kit.graph.delegate.modern-1.10.6] startup
+[60.878s] [ext: omni.sensors.tiled-0.0.3] startup
+[60.901s] [ext: omni.physx.supportui-106.0.16] startup
+[61.092s] [ext: omni.physx.telemetry-106.0.16] startup
+[61.215s] [ext: omni.physx.camera-106.0.16] startup
+[61.405s] [ext: omni.isaac.ui-0.15.1] startup
+[61.593s] [ext: omni.warp-1.1.0] startup
+[61.727s] [ext: omni.syntheticdata-0.6.7] startup
+[62.063s] [ext: omni.physx.bundle-106.0.16] startup
+[62.066s] [ext: omni.isaac.utils-1.0.1] startup
+[62.348s] [ext: omni.replicator.core-1.11.8] startup
+2026-05-22 08:19:17 [62,068ms] [Warning] [omni.replicator.core.scripts.annotators] Annotator PostProcessDispatch is already registered, overwriting annotator template
+[64.439s] [ext: omni.isaac.lula-3.0.1] startup
+[64.751s] [ext: omni.isaac.surface_gripper-1.0.1] startup
+[65.027s] [ext: omni.isaac.core_nodes-1.15.4] startup
+[65.339s] [ext: omni.isaac.cloner-0.8.1] startup
+[65.451s] [ext: omni.isaac.motion_generation-7.0.1] startup
+[66.006s] [ext: omni.isaac.manipulators-2.1.0] startup
+[66.180s] [ext: omni.kit.graph.widget.variables-2.1.0] startup
+[66.384s] [ext: omni.isaac.gym-0.11.3] startup
+[66.499s] [ext: omni.isaac.dofbot-0.3.2] startup
+[66.568s] [ext: omni.graph.window.core-1.107.1] startup
+[66.752s] [ext: omni.importer.mjcf-1.1.0] startup
+[67.024s] [ext: omni.isaac.menu-0.4.1] startup
+[67.138s] [ext: omni.graph.window.generic-1.23.1] startup
+[67.246s] [ext: omni.graph.window.action-1.25.2] startup
+[67.362s] [ext: omni.kit.actions.window-1.1.1] startup
+[67.529s] [ext: omni.kit.viewport.menubar.lighting-106.0.2] startup
+[67.653s] [ext: omni.isaac.wheeled_robots-2.1.3] startup
+[67.921s] [ext: omni.kit.ui.actions-1.0.1] startup
+[68.086s] [ext: omni.kit.hotkeys.window-1.4.5] startup
+[68.620s] [ext: omni.kit.selection-0.1.4] startup
+[69.279s] [ext: omni.kit.manipulator.camera-105.0.5] startup
+[69.616s] [ext: omni.kit.menu.common-1.1.5] startup
+[69.779s] [ext: omni.isaac.kit-1.10.0] startup
+[69.782s] [ext: omni.kit.menu.edit-1.1.19] startup
+[69.921s] [ext: omni.kit.menu.file-1.1.9] startup
+[70.029s] [ext: omni.isaac.franka-0.4.1] startup
+[70.100s] [ext: omni.kit.widget.stage_icons-1.0.3] startup
+[70.222s] [ext: omni.kit.profiler.window-2.2.1] startup
+2026-05-22 08:19:25 [70,548ms] [Warning] [omni.kit.profiler.window] remove _SpanInstance.__lt__ and use insort 'key' arg instead
+[71.174s] [ext: omni.kit.property.audio-1.0.11] startup
+[71.289s] [ext: omni.isaac.cortex-0.3.8] startup
+[71.364s] [ext: omni.kit.window.stage-2.5.9] startup
+[71.473s] [ext: omni.kit.property.geometry-1.3.0] startup
+[71.635s] [ext: omni.kit.property.camera-1.0.6] startup
+[71.744s] [ext: omni.sensors.nv.common-1.0.1] startup
+[71.774s] [ext: omni.kit.menu.stage-1.2.5] startup
+[71.873s] [ext: omni.isaac.debug_draw-0.7.1] startup
+[72.007s] [ext: omni.sensors.nv.wpm-1.0.0] startup
+[72.023s] [ext: omni.sensors.nv.materials-1.0.0] startup
+[72.028s] [ext: omni.isaac.range_sensor-3.0.1] startup
+[72.362s] [ext: omni.hydra.scene_api-0.1.2] startup
+[72.444s] [ext: omni.sensors.nv.radar-1.0.1] startup
+[72.457s] [ext: omni.sensors.nv.lidar-1.0.1] startup
+[72.468s] [ext: omni.kit.property.render-1.1.1] startup
+[72.585s] [ext: omni.kit.property.transform-1.5.1] startup
+[72.750s] [ext: omni.kit.property.light-1.0.8] startup
+[72.864s] [ext: omni.isaac.sensor-11.3.0] startup
+[73.337s] [ext: omni.isaac.block_world-1.0.0] startup
+[73.491s] [ext: omni.kit.property.bundle-1.2.11] startup
+[73.602s] [ext: omni.kit.property.isaac-0.2.3] startup
+[73.698s] [ext: omni.isaac.quadruped-1.4.5] startup
+[73.876s] [ext: omni.isaac.occupancy_map-1.0.1] startup
+[74.227s] [ext: omni.rtx.window.settings-0.6.15] startup
+[74.501s] [ext: omni.kit.widget.live-2.1.6] startup
+[74.613s] [ext: omni.kit.widget.calendar-1.0.8] startup
+[74.732s] [ext: omni.kit.property.layer-1.1.5] startup
+[74.849s] [ext: omni.kit.viewport.menubar.render-106.1.2] startup
+[75.011s] [ext: omni.kit.viewport.menubar.settings-106.0.0] startup
+[75.247s] [ext: omni.kit.viewport.rtx-104.0.1] startup
+[75.252s] [ext: omni.kit.widget.cache_indicator-2.0.8] startup
+[75.350s] [ext: omni.kit.widget.extended_searchfield-1.0.27] startup
+2026-05-22 08:19:29 [74,767ms] [Warning] [omni.kit.widget.cache_indicator.cache_state_menu] Unable to detect Omniverse Cache Server. Consider installing it for better IO performance.
+[75.522s] [ext: omni.kit.widget.timeline-105.0.1] startup
+[75.654s] [ext: omni.kit.window.commands-0.2.5] startup
+[75.755s] [ext: omni.kit.window.console-0.2.12] startup
+[75.933s] [ext: omni.kit.window.script_editor-1.7.6] startup
+[76.068s] [ext: omni.kit.menu.create-1.0.12] startup
+[76.204s] [ext: omni.kit.window.status_bar-0.1.6] startup
+[76.242s] [ext: omni.kit.window.title-1.1.3] startup
+2026-05-22 08:19:30 [75,762ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:19:30 [75,762ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:19:30 [75,771ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:19:30 [75,771ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+[76.358s] [ext: omni.replicator.isaac-1.15.0] startup
+[76.693s] [ext: omni.replicator.replicator_yaml-2.0.5] startup
+[77.133s] [ext: omni.rtx.settings.core-0.6.0] startup
+[77.415s] [ext: omni.kit.stage_column.payload-2.0.0] startup
+[77.517s] [ext: omni.isaac.scene_blox-0.1.1] startup
+[77.585s] [ext: omni.kit.stage_column.variant-1.0.13] startup
+[77.694s] [ext: semantics.schema.editor-0.3.4] startup
+[77.790s] [ext: semantics.schema.property-1.0.2] startup
+[77.876s] [ext: omni.kit.viewport.menubar.camera-105.1.8] startup
+[78.069s] [ext: omni.isaac.universal_robots-0.3.5] startup
+[78.144s] [ext: omni.isaac.cortex.sample_behaviors-1.0.5] startup
+[78.242s] [ext: omni.importer.urdf-1.14.1] startup
+[78.610s] [ext: omni.kit.window.stats-0.1.6] startup
+[78.731s] [ext: omni.isaac.sim.python-4.0.0] startup
+[78.737s] Simulation App Starting
+[163.190s] app ready
+2026-05-22 08:20:58 [163,707ms] [Warning] [omni.kit.imgui_renderer.plugin] _createExtendCursor: No windowing.
+2026-05-22 08:20:58 [163,707ms] [Warning] [omni.kit.imgui_renderer.plugin] _createExtendCursor: No windowing.
+[170.696s] Simulation App Startup Complete
+2026-05-22 08:22:05 [230,656ms] [Warning] [omni.fabric.plugin] No source has valid data array=0x747484561920 usdValid=0 cpuValid=0
+2026-05-22 08:22:05 [230,862ms] [Warning] [omni.fabric.plugin] No source has valid data array=0x74748d549160 usdValid=0 cpuValid=0
+2026-05-22 08:22:06 [231,682ms] [Warning] [omni.syntheticdata.plugin] OgnSdPostRenderVarToHost : rendervar copy from texture directly to host buffer is counter-performant. Please use copy from texture to device buffer first.
+2026-05-22 08:22:06 [231,903ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:06 [231,903ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:07 [232,519ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:07 [232,519ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:07 [232,676ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:07 [232,676ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:07 [232,933ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:07 [232,933ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:08 [233,240ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:08 [233,240ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:08 [233,460ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:08 [233,461ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:08 [233,758ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:08 [233,758ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:09 [234,073ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:09 [234,073ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:09 [234,255ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:09 [234,255ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:09 [234,564ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:09 [234,564ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:09 [234,868ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:09 [234,868ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:10 [235,089ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:10 [235,089ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:10 [235,303ms] [Warning] [omni.fabric.plugin] removePath called on non-existent path /Render/PostProcess/SDGPipeline/RenderProduct_Replicator_PostProcessDispatch 
+
+2026-05-22 08:22:11 [236,803ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:11 [236,803ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:11 [236,973ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:11 [236,973ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:12 [237,219ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:12 [237,219ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:12 [237,388ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:12 [237,388ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:12 [237,549ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:12 [237,549ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:12 [237,787ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:12 [237,787ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:12 [237,929ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:12 [237,929ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:13 [238,060ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:13 [238,060ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:13 [238,195ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:13 [238,195ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:13 [238,323ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:13 [238,323ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:13 [238,476ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:13 [238,476ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:22:13 [238,627ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:22:13 [238,627ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:37:35 [1,160,450ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:37:35 [1,160,450ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:37:35 [1,160,838ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:37:35 [1,160,838ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:37:36 [1,161,364ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:37:36 [1,161,364ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:37:36 [1,161,807ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:37:36 [1,161,807ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:37:37 [1,162,373ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:37:37 [1,162,373ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:37:37 [1,162,846ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:37:37 [1,162,846ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:37:38 [1,163,306ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:37:38 [1,163,306ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:37:38 [1,163,866ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:37:38 [1,163,866ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:37:39 [1,164,316ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:37:39 [1,164,316ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:37:39 [1,164,747ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:37:39 [1,164,747ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:37:40 [1,165,326ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:37:40 [1,165,326ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:37:40 [1,165,765ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:37:40 [1,165,765ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:37:41 [1,166,145ms] [Warning] [carb] Client omni.stageupdate.plugin has acquired [omni::hydra::IOmniHydra v2.0] 100 times. Consider accessing this interface with carb::getCachedInterface() (Performance warning)
+2026-05-22 08:38:11 [1,196,120ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:11 [1,196,120ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:11 [1,196,708ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:11 [1,196,708ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:12 [1,197,264ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:12 [1,197,264ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:12 [1,197,820ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:12 [1,197,820ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:13 [1,198,317ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:13 [1,198,317ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:13 [1,198,318ms] [Warning] [carb] Client carb.windowing-glfw.plugin has acquired [carb::settings::ISettings v1.0] 100 times. Consider accessing this interface with carb::getCachedInterface() (Performance warning)
+2026-05-22 08:38:13 [1,198,947ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:13 [1,198,947ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:14 [1,199,484ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:14 [1,199,484ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:14 [1,199,956ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:14 [1,199,956ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:15 [1,200,562ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:15 [1,200,563ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:16 [1,201,142ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:16 [1,201,142ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:16 [1,201,602ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:16 [1,201,602ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:17 [1,202,148ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:17 [1,202,148ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:19 [1,204,298ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:19 [1,204,298ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:20 [1,205,058ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:20 [1,205,058ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:20 [1,205,476ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:20 [1,205,476ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:21 [1,206,192ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:21 [1,206,193ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:21 [1,206,921ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:21 [1,206,921ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:22 [1,207,607ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:22 [1,207,607ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:23 [1,208,299ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:23 [1,208,299ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:23 [1,208,975ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:23 [1,208,975ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:24 [1,209,672ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:24 [1,209,672ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:25 [1,210,384ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:25 [1,210,384ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:26 [1,211,080ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:26 [1,211,080ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:26 [1,211,674ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:26 [1,211,674ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:28 [1,213,727ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:28 [1,213,727ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:29 [1,214,469ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:29 [1,214,469ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:29 [1,214,902ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:29 [1,214,902ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:30 [1,215,699ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:30 [1,215,699ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:31 [1,216,593ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:31 [1,216,593ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:32 [1,217,396ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:32 [1,217,396ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:33 [1,218,256ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:33 [1,218,256ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:34 [1,219,096ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:34 [1,219,096ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:34 [1,219,882ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:34 [1,219,882ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:35 [1,220,659ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:35 [1,220,659ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:35 [1,220,947ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:35 [1,220,947ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:38:36 [1,221,396ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:38:36 [1,221,396ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:39:18 [1,264,045ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:39:18 [1,264,045ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:39:19 [1,264,818ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:39:19 [1,264,818ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:39:20 [1,265,739ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:39:20 [1,265,739ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:39:21 [1,266,607ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:39:21 [1,266,607ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:39:22 [1,267,588ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:39:22 [1,267,588ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:39:23 [1,268,532ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:39:23 [1,268,532ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:39:24 [1,269,510ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:39:24 [1,269,510ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:39:25 [1,270,449ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:39:25 [1,270,449ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:39:26 [1,271,347ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:39:26 [1,271,347ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:39:27 [1,272,250ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:39:27 [1,272,250ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:39:28 [1,273,233ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:39:28 [1,273,233ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:39:29 [1,274,231ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:39:29 [1,274,231ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:39:29 [1,274,871ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-05-22 08:39:29 [1,274,871ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.4]) (impl: carb.windowing-glfw.plugin)
+2026-05-22 08:39:31 [1,276,266ms] [Warning] [omni.usd] Unexpected reference count of 4 for UsdStage '/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e.usda' while being closed in UsdContext (this may indicate it is still resident in memory).
+[1277.230s] Simulation App Shutting Down

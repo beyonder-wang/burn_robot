@@ -1,0 +1,36 @@
+{
+  "status": "success_end_effector_v0_created",
+  "input_scene": "/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e.usda",
+  "output_scene": "/nvme-ssd/wangboyu/burn_robot_mvp/outputs/burn_robot_scene_with_ur5e_ee_v0.usda",
+  "right_root": "/World/UR5e_Right_Real",
+  "right_tool0": "/World/UR5e_Right_Real/tool0",
+  "ee_root": "/World/UR5e_Right_Real/tool0/EndEffectorV0",
+  "treatment_tip": "/World/UR5e_Right_Real/tool0/TreatmentTip",
+  "tip_offset_local": [
+    0.0,
+    0.0,
+    0.12
+  ],
+  "world_positions": {
+    "right_tool0": [
+      0.7170999616384508,
+      0.8172000050544739,
+      0.8428000050783158
+    ],
+    "ee_root": [
+      0.7170999616384508,
+      0.8172000050544739,
+      0.8428000050783158
+    ],
+    "treatment_tip": [
+      0.5970999616384508,
+      0.8172000050544725,
+      0.8428000050783158
+    ]
+  },
+  "notes": [
+    "EndEffectorV0 is visual-only for V0.",
+    "No collision is added yet, to avoid disturbing articulation control.",
+    "Future IK should optimize TreatmentTip instead of tool0."
+  ]
+}
